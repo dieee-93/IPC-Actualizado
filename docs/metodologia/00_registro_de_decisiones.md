@@ -32,7 +32,8 @@ Números de capítulo y de página: verificados contra el índice del PDF del ma
 1. **Nota INDEC de febrero de 2011** (`argentina/ipc_metodologia_02_11.pdf`, 3 págs.): *"Implementación de índices encadenados en el IPC-GBA base abril 2008=100"*. Cita el manual de 2004 para sostener que no se pueden usar las mismas ponderaciones indefinidamente. Valor documental: el propio INDEC reconocía ese criterio. **Cautela:** corresponde al IPC-GBA del período de la intervención (2007-2015), por lo que no se toma como modelo de implementación.
 2. **El INDEC ya parcheó ponderadores con fuentes distintas de la encuesta** en la base 2016: reponderó telefonía fija, móvil e internet según facturación, para corregir una estructura de gasto más antigua (Metod. §4.2). Es un precedente interno de uso de datos administrativos para actualizar pesos.
 3. **El alquiler pesa 5,0% del gasto de consumo del total de hogares, pero 21,0% entre inquilinos** (ENGHo-IG, ENGHo 2017-18). Es la evidencia primaria detrás del problema de la CBT sin alquiler.
-4. **La ENGHo 2017-18 es utilizable**: bases públicas de hogares, personas, gastos, artículos, equipamiento, hábitos y réplicas bootstrap; campo noviembre 2017 a noviembre 2018 (ENGHo-MU §1 y §2.1).
+4. **Los microdatos reproducen las cifras publicadas por el INDEC** (5 de 7 con diferencia menor a 0,05 pp; 2 sin reconciliar), ver `03_ponderadores.md` §8.
+5. **La ENGHo 2017-18 es utilizable**: bases públicas de hogares, personas, gastos, artículos, equipamiento, hábitos y réplicas bootstrap; campo noviembre 2017 a noviembre 2018 (ENGHo-MU §1 y §2.1).
 
 ## Decisiones
 

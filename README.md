@@ -30,6 +30,15 @@ python src/compute_index.py basket/basket_2026-07.csv actualizada
 python src/compute_index.py basket/basket_2026-07.csv actualizada data/raw/precios_2026-08.csv
 ```
 
+## Ponderadores (ENGHo 2017-18)
+
+```bash
+cd src
+python validate_engho.py   # reproduce cifras publicadas por el INDEC desde los microdatos
+python build_shares.py     # genera data/processed/engho2017_18_participaciones.csv
+```
+Los microdatos están en `data/raw/` (ver `docs/metodologia/03_ponderadores.md`).
+
 ## Reglas del proyecto
 
 1. **No se inventan datos.** Cada precio lleva su fuente y una marca `verified` / `estimate`.

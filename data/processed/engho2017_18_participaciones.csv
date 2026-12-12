@@ -1,0 +1,1566 @@
+nivel,codigo,descripcion,participacion_pct,n_registros,n_hogares
+division,A01,ALIMENTOS Y BEBIDAS NO ALCOHÓLICAS,22.681446,415202,21093
+division,A02,BEBIDAS ALCOHÓLICAS Y TABACO,1.962481,13402,8357
+division,A03,PRENDAS DE VESTIR Y CALZADO,6.818607,48071,14056
+division,A04,"VIVIENDA, AGUA, ELECTRICIDAD, GAS Y OTROS COMBUSTIBLES",14.463099,80446,21418
+division,A05,EQUIPAMIENTO Y MANTENIMIENTO DEL HOGAR,5.50867,61581,16478
+division,A06,SALUD,6.445696,28771,11835
+division,A07,TRANSPORTE,14.299042,54123,18197
+division,A08,COMUNICACIONES,5.137593,43242,18943
+division,A09,RECREACIÓN Y CULTURA,8.615241,55720,19278
+division,A10,EDUCACIÓN,3.089088,7714,4805
+division,A11,RESTAURANTES Y HOTELES,6.561205,39902,12304
+division,A12,BIENES Y SERVICIOS VARIOS,4.417833,53630,17624
+grupo,A011,ALIMENTOS,20.216906,369933,21011
+grupo,A012,BEBIDAS NO ALCOHOLICAS,2.46454,45269,17179
+grupo,A021,BEBIDAS ALCOHÓLICAS,1.03541,7912,5513
+grupo,A022,TABACO,0.927071,5490,4445
+grupo,A031,PRENDAS DE VESTIR,4.610776,38145,12647
+grupo,A032,CALZADO,2.207831,9926,7399
+grupo,A041,ALQUILERES EFECTIVOS DE LA VIVIENDA,5.00772,4548,4315
+grupo,A043,CONSERVACIÓN Y REPARACIÓN DE LA VIVIENDA,1.093568,10359,5255
+grupo,A044,SUMINISTRO DE AGUA Y SERVICIOS DIVERSOS RELACIONADOS CON LA VIVIENDA,2.483347,22164,18067
+grupo,A045,"ELECTRICIDAD, GAS Y OTROS COMBUSTIBLES",5.878464,43375,21075
+grupo,A051,"MUEBLES, ACCESORIOS, ALFOMBRAS Y OTROS MATERIALES PARA PISOS",0.569849,4410,3292
+grupo,A052,PRODUCTOS TEXTILES PARA EL HOGAR,0.144384,6203,4418
+grupo,A053,ARTEFACTOS PARA EL HOGAR,0.910188,5481,4214
+grupo,A054,"ARTÍCULOS DE VIDRIO Y CRISTAL, VAJILLA Y UTENSILIOS PARA EL HOGAR",0.424467,6255,4384
+grupo,A055,HERRAMIENTAS Y EQUIPOS PARA EL HOGAR Y EL JARDIN,0.323603,6113,4484
+grupo,A056,BIENES Y SERVICIOS PARA LA CONSERVACION ORDINARIA DEL HOGAR,3.136178,33119,13033
+grupo,A061,"PRODUCTOS, ARTEFACTOS Y EQUIPOS MÉDICOS",2.714415,13231,7420
+grupo,A062,SERVICIOS PARA PACIENTES AMBULATORIOS,1.321116,12065,6135
+grupo,A063,SERVICIOS HOSPITALARIOS,0.119885,452,438
+grupo,A064,SEGUROS MÉDICOS,2.290281,3023,2899
+grupo,A071,ADQUISICIÓN Y VENTA DE VEHÍCULOS,3.021788,3036,2204
+grupo,A072,FUNCIONAMIENTO DE EQUIPOS DE TRANSPORTE PERSONAL,8.092515,24383,11924
+grupo,A073,SERVICIOS DE TRANSPORTE,3.184738,26704,12337
+grupo,A081,SERVICIOS POSTALES,0.005823,144,141
+grupo,A082,EQUIPOS TELEFÓNICOS Y DE FACSÍMILE,0.566734,3530,3225
+grupo,A083,SERVICIOS TELEFÓNICOS Y DE FASCÍMILE,4.565036,39568,18684
+grupo,A091,"EQUIPO AUDIOVISUAL, FOTOGRÁFICO Y DE PROCESAMIENTO DE LA INFORMACIÓN",0.79794,4269,3373
+grupo,A092,OTROS PRODUCTOS DURADEROS IMPORTANTES PARA RECREACION Y CULTURA,0.048781,234,219
+grupo,A093,"OTROS ARTÍCULOS PARA LA RECREACIÓN, JARDINES Y ANIMALES DOMÉSTICOS",2.185569,16345,10569
+grupo,A094,SERVICIOS RECREATIVOS Y CULTURALES,3.439691,23775,16744
+grupo,A095,"PERIÓDICOS, LIBROS, PAPELES Y ÚTILES DE OFICINA",0.955862,10046,5917
+grupo,A096,PAQUETES TURÍSTICOS,1.187398,1051,925
+grupo,A101,"ENSEÑANZA INFANTIL, PREESCOLAR Y ENSEÑANZA PRIMARIA",1.474009,3090,2129
+grupo,A102,ENSEÑANZA SECUNDARIA,0.694085,1745,1389
+grupo,A103,ENSEÑANZA SUPERIOR,0.484657,1027,792
+grupo,A104,ENSEÑANZA NO ATRIBUIBLE A NINGÚN NIVEL,0.436338,1852,1739
+grupo,A111,RESTAURANTES Y COMIDAS FUERA DEL HOGAR,6.18346,39023,12141
+grupo,A112,SERVICIOS DE ALOJAMIENTO,0.377746,879,841
+grupo,A121,CUIDADO PERSONAL,2.649732,36427,15137
+grupo,A123,EFECTOS PERSONALES,0.274158,3066,2613
+grupo,A124,PROTECCIÓN SOCIAL,0.328832,289,235
+grupo,A125,SEGUROS,0.775032,10321,8709
+grupo,A126,SERVICIOS FINANCIEROS,0.048473,1655,1510
+grupo,A127,OTROS SERVICIOS N.E.P.,0.341606,1872,1609
+clase,A0111,Pan y cereales,3.90985,84070,20046
+clase,A0112,Carne,7.563828,69068,18976
+clase,A0113,Pescado,0.333685,3216,2795
+clase,A0114,"Leche, queso y huevos",2.900486,50148,17433
+clase,A0115,Aceites y grasas,0.513472,9060,7370
+clase,A0116,Frutas,0.973271,26349,10906
+clase,A0117,"Verduras, tubérculos y legumbres",2.168811,85860,18292
+clase,A0118,"Azúcar, mermelada, miel, chocolate y dulces de azúcar",1.116844,24453,11872
+clase,A0119,Productos alimenticios n.e.p.,0.736659,17709,9573
+clase,A0121,"Café, té, yerba y cacao",0.618907,11192,7871
+clase,A0122,"Aguas minerales, bebidas gaseosas y jugos",1.845496,34076,15504
+clase,A0123,Otras bebidas no alcohólicas,0.000137,1,1
+clase,A0211,Bebidas destiladas,0.02313,132,128
+clase,A0212,Vino,0.551916,3838,3162
+clase,A0213,Cerveza,0.45993,3939,3258
+clase,A0214,Otras bebidas alcohólicas,0.000434,3,3
+clase,A0221,Tabaco,0.927071,5490,4445
+clase,A0311,Materiales para prendas de vestir,0.10896,1278,1149
+clase,A0312,Prendas de vestir,4.340128,34270,11888
+clase,A0313,Otros artículos y accesorios de vestir,0.061356,1588,1355
+clase,A0314,"Limpieza, reparación y alquiler de prendas de vestir",0.100331,1009,982
+clase,A0321,Zapatos y otros calzados,2.190344,9600,7233
+clase,A0322,Reparación y alquiler de calzado,0.017487,326,325
+clase,A0411,Alquileres efectivos pagados por los inquilinos,4.544343,3605,3600
+clase,A0412,Otros alquileres efectivos,0.463377,943,912
+clase,A0431,Materiales para la conservación y la reparación de la vivienda,0.47522,7189,4000
+clase,A0432,Servicios para la conservación y la reparación de la vivienda,0.618348,3170,2753
+clase,A0441,Suministro de agua,1.071766,18186,17461
+clase,A0442,Recogida de basura,0.089386,1569,1568
+clase,A0443,Alcantarillado,0.016297,297,297
+clase,A0444,Otros servicios relacionados con la vivienda n.e.p.,1.305898,2112,2030
+clase,A0451,Electricidad,3.484866,20707,20224
+clase,A0452,Gas,2.3225,21273,20638
+clase,A0453,Otros combustibles sólidos y líquidos,0.071098,1395,1380
+clase,A0511,Muebles y accesorios,0.558493,4081,3117
+clase,A0512,Alfombras y otros materiales para pisos,0.003498,240,237
+clase,A0513,"Reparación de muebles, accesorios y materiales para pisos",0.007858,89,88
+clase,A0521,Productos textiles para el hogar,0.144384,6203,4418
+clase,A0531,Artefactos grandes para el hogar,0.802488,3167,2658
+clase,A0532,Artefactos eléctricos pequeños para el hogar,0.076382,1813,1627
+clase,A0533,Reparación de artefactos para el hogar,0.031319,501,466
+clase,A0541,"Artículos de vidrio y cristal, vajilla y utensilios para el hogar",0.424467,6255,4384
+clase,A0551,Herramientas y equipos grandes,0.117661,1145,1023
+clase,A0552,Herramientas pequeñas y accesorios diversos,0.205942,4968,3866
+clase,A0561,Bienes para el hogar no duraderos,1.29778,30159,12081
+clase,A0562,Servicios domésticos y para el hogar,1.838399,2960,2433
+clase,A0611,Productos farmacéuticos,2.395623,9926,5712
+clase,A0612,Otros productos médicos,0.056513,954,781
+clase,A0613,Artefactos y equipos terapéuticos,0.262279,2351,2164
+clase,A0621,Servicios médicos,0.336927,5725,4398
+clase,A0622,Servicios dentales,0.445204,2133,1930
+clase,A0623,Servicios paramédicos,0.538985,4207,3140
+clase,A0631,Servicios hospitalarios,0.119885,452,438
+clase,A0641,Seguros relacionados con la salud,2.290281,3023,2899
+clase,A0711,Automóviles,2.826457,2089,1459
+clase,A0712,Motocicletas,0.151733,663,603
+clase,A0713,Bicicletas,0.027509,265,255
+clase,A0714,Otros vehículos,0.016088,19,16
+clase,A0721,Piezas de repuesto y accesorios para equipo de transporte personal,0.182329,1980,1730
+clase,A0722,Combustibles y lubricantes para equipo de transporte personal,6.481218,13729,10549
+clase,A0723,Conservación y reparación de equipos de transporte personal,0.965229,6462,4910
+clase,A0724,Otros servicios relativos al equipo de transporte personal,0.463739,2212,1763
+clase,A0731,Transporte ferroviario de pasajeros,0.175184,2662,1617
+clase,A0732,Transporte automotor de pasajeros,2.479317,22752,11859
+clase,A0733,Transporte aéreo de pasajeros,0.48424,726,684
+clase,A0734,Transporte acuático de pasajeros,0.011277,59,55
+clase,A0735,Transporte combinado de pasajeros,0.005308,84,72
+clase,A0736,Otros servicios de transporte,0.029413,421,420
+clase,A0811,Servicios postales,0.005823,144,141
+clase,A0821,Equipos telefónicos y de facsímile,0.566734,3530,3225
+clase,A0831,Servicios telefónicos y de fascímile,4.565036,39568,18684
+clase,A0911,"Equipo para la recepción, grabación y reproducción de sonidos e imágenes",0.4874,1916,1795
+clase,A0912,Equipo fotográfico y cinematográfico e instrumentos ópticos,0.023973,84,81
+clase,A0913,Equipos de procesamiento e información,0.214152,1149,1042
+clase,A0914,Medios para la grabación,0.057271,841,795
+clase,A0915,"Reparación de equipo audiovisual, fotográfico y de procesamiento de información",0.015143,279,270
+clase,A0921,Artefactos duraderos importantes para recreación y cultura,0.02469,34,31
+clase,A0922,Instrumentos musicales,0.021165,165,159
+clase,A0923,Conservación y reparación de otros bienes duraderos importantes para la recreación y cultura,0.002927,35,35
+clase,A0931,"Juegos, juguetes y aficiones",0.670906,3609,2764
+clase,A0932,"Equipo de deportes, campamentos y recreación al aire libre",0.380383,1081,986
+clase,A0933,"Jardines, plantas y flores",0.093264,1531,1305
+clase,A0934,Animales domésticos y productos conexos,0.850563,8867,8378
+clase,A0935,Servicios de veterinaria y de otro tipo para animales domésticos,0.190453,1257,1183
+clase,A0941,Servicios recreativos y deportivos,0.851163,4993,3975
+clase,A0942,Servicios culturales,2.566725,18328,16036
+clase,A0943,Juegos de azar,0.021802,454,432
+clase,A0951,Libros,0.517735,3501,3033
+clase,A0952,Diarios y periódicos,0.109114,1187,1062
+clase,A0953,Material impreso diverso,0.012469,179,177
+clase,A0954,"Papel, útiles de oficina y materiales de dibujo",0.316544,5179,2844
+clase,A0961,Paquetes turísticos todo incluido,1.187398,1051,925
+clase,A1011,"ENSEÑANZA INFANTIL, PREESCOLAR Y ENSEÑANZA PRIMARIA",1.474009,3090,2129
+clase,A1021,ENSEÑANZA SECUNDARIA,0.694085,1745,1389
+clase,A1031,ENSEÑANZA SUPERIOR,0.484657,1027,792
+clase,A1041,ENSEÑANZA NO ATRIBUIBLE A NINGÚN NIVEL,0.436338,1852,1739
+clase,A1111,"Restaurantes, bares y casas de comidas",5.755351,36770,11797
+clase,A1112,Comedores y cantinas en empresas y escolares,0.428109,2253,1320
+clase,A1121,Servicios de alojamiento,0.377746,879,841
+clase,A1211,Salones de peluquería y establecimientos de cuidados personal,0.856892,12116,9075
+clase,A1212,Aparatos eléctricos para el cuidado personal,0.10178,896,880
+clase,A1213,"Otros aparatos, artículos y productos para la atención personal",1.69106,23415,10675
+clase,A1231,Joyería y relojes,0.071069,737,700
+clase,A1232,Otros efectos personales,0.203089,2329,2102
+clase,A1241,Protección social,0.328832,289,235
+clase,A1251,Seguro de vida,0.06849,738,736
+clase,A1252,Seguros relacionados con la vivienda,0.03653,1892,1808
+clase,A1254,Seguros relacionados con el transporte,0.646159,7566,7528
+clase,A1255,Otros seguros,0.023853,125,124
+clase,A1262,Otros servicios financieros,0.048473,1655,1510
+clase,A1271,Otros servicios n.e.p.,0.341606,1872,1609
+subclase,A01111,Productos de panadería y pastelería,2.594101,51629,19195
+subclase,A01112,"Harinas, arroz y cereales",0.482962,15683,10461
+subclase,A01113,Pastas,0.832788,16758,11697
+subclase,A01121,"Carne vacuna, fresca, congelada o semipreparadas",4.591625,35333,16124
+subclase,A01122,"Carne de ave, fresca, congelada o semipreparadas",1.902516,17903,12670
+subclase,A01123,"Carne porcina u ovina, fresca o congelada",0.343719,2044,1846
+subclase,A01124,Otras carnes frescas o congeladas,0.006052,19,18
+subclase,A01125,"Embutidos frescos, fiambres y procesados en base a carne",0.719916,13769,8712
+subclase,A01131,"Pescados y mariscos frescos, congelados o semipreparados",0.225172,1485,1358
+subclase,A01132,Pescados y mariscos en conserva,0.108513,1731,1630
+subclase,A01141,Leches,0.829076,11796,9612
+subclase,A01142,Quesos,1.173441,17857,11321
+subclase,A01143,Yogur y otros productos lácteos,0.541049,10492,7540
+subclase,A01144,Huevos,0.35692,10003,9244
+subclase,A01151,Aceites,0.378591,6140,5838
+subclase,A01152,Grasas para la cocina,0.017335,600,587
+subclase,A01153,Manteca,0.117546,2320,2250
+subclase,A01161,Frutas frescas o congeladas,0.889997,24868,10541
+subclase,A01162,"Frutas procesadas, secas o en conserva",0.083274,1481,1272
+subclase,A01171,Verduras frescas,1.706135,74272,17207
+subclase,A01172,"Verduras, tubérculos y legumbres congelados y semipreparados",0.186029,1717,1513
+subclase,A01173,"Verduras, tubérculos y legumbres secos o en conserva",0.276647,9871,7452
+subclase,A01181,Azúcar y edulcorantes,0.205198,6037,5595
+subclase,A01182,"Dulces, mermeladas y miel, exceptuando el Dulce de Leche",0.105375,2424,2169
+subclase,A01183,Helados,0.336023,3045,2480
+subclase,A01184,Chocolates y otros dulces (golosinas),0.470248,12947,6905
+subclase,A01191,"Sal, especias y condimentos",0.283995,10741,6764
+subclase,A01192,"Sopas, preparaciones para postres, alimentos para bebés, levadura y snacks",0.239508,6805,5209
+subclase,A01193,Gastos no discriminados,0.213156,163,137
+subclase,A01211,Café,0.163782,1852,1768
+subclase,A01212,Te y otras hierbas de infusión,0.055536,2006,1909
+subclase,A01213,Yerba mate,0.338025,6295,5782
+subclase,A01214,Cacao y otras infusiones,0.061564,1039,974
+subclase,A01221,"Agua mineral, purificada y soda",0.335984,5092,4081
+subclase,A01222,Gaseosas,1.042544,16356,10809
+subclase,A01223,Jugos y refrescos líquidos y en polvo,0.466822,12624,9050
+subclase,A01224,"Surtidos de agua mineral, bebidas gaseosas y jugos",0.000146,4,4
+subclase,A01231,Otras bebidas no alcohólicas,0.000137,1,1
+subclase,A02111,"Bebidas espirituosas, destiladas y licores",0.02313,132,128
+subclase,A02122,Vinos,0.551916,3838,3162
+subclase,A02133,Cerveza,0.45993,3939,3258
+subclase,A02144,Otras bebidas alcohólicas,0.000434,3,3
+subclase,A02211,Tabaco,0.927071,5490,4445
+subclase,A03111,Telas,0.075524,782,728
+subclase,A03112,Hilados para tejer,0.033436,496,478
+subclase,A03121,Ropa exterior para hombre,1.65255,9795,6009
+subclase,A03122,Ropa exterior para mujer,1.555767,11127,6679
+subclase,A03123,Ropa exterior para niños,0.785154,7207,4017
+subclase,A03124,Ropa interior para hombres,0.109739,2140,1707
+subclase,A03125,Ropa interior para mujeres,0.174838,2591,2010
+subclase,A03126,Ropa interior para niños,0.06208,1410,1101
+subclase,A03131,Complementos y accesorios para vestir,0.052379,937,855
+subclase,A03132,Artículos para coser y tejer,0.008977,651,552
+subclase,A03141,"Limpieza, reparación, alquiler de ropa",0.100331,1009,982
+subclase,A03211,Calzado para hombre,0.905317,3431,3220
+subclase,A03212,Calzado para mujer,0.825539,3637,3367
+subclase,A03213,Calzado para niño,0.459488,2532,2256
+subclase,A03221,"Limpieza, reparación y alquiler de calzado",0.017487,326,325
+subclase,A04111,Alquiler de la vivienda,4.544343,3605,3600
+subclase,A04122,Alquiler de otras viviendas,0.463377,943,912
+subclase,A04311,Materiales para la reparación de la vivienda,0.47522,7189,4000
+subclase,A04321,Servicios para la conservación y la reparación de la vivienda,0.618348,3170,2753
+subclase,A04411,Suministro de agua,1.071766,18186,17461
+subclase,A04421,Recogida de basura,0.089386,1569,1568
+subclase,A04431,Alcantarillado,0.016297,297,297
+subclase,A04441,Gastos comunes por la vivienda y/o cochera y otros gastos,1.305898,2112,2030
+subclase,A04511,Electricidad,3.484866,20707,20224
+subclase,A04521,Gas,2.3225,21273,20638
+subclase,A04531,Otros combustibles sólidos y líquidos,0.071098,1395,1380
+subclase,A05111,Muebles para el dormitorio,0.279269,1389,1216
+subclase,A05112,Muebles para el living y el comedor,0.157079,890,777
+subclase,A05113,"Otros muebles (cocina, baño, etc..)",0.086673,580,545
+subclase,A05114,Accesorios para el hogar,0.035472,1222,1147
+subclase,A05121,Alfombras,0.003498,240,237
+subclase,A05131,"Reparación de muebles, accesorios y materiales para pisos",0.007858,89,88
+subclase,A05211,Ropa de cama (incluye almohada),0.104026,3704,3107
+subclase,A05212,Otros artículos textiles para el hogar (cortinas y otros),0.040256,2490,2100
+subclase,A05213,Reparación de artículos textiles para el hogar (cortinas y otros),0.000103,9,9
+subclase,A05311,Artefactos grandes para cocinar y conservar los alimentos,0.378894,1348,1233
+subclase,A05312,"Artefactos  grandes para limpiar, climatizar y conservar la vivienda",0.233764,1074,1018
+subclase,A05313,Artefactos eléctricos grandes para limpiar y conservar la ropa,0.18983,745,713
+subclase,A05321,Artefactos eléctricos pequeños para el hogar,0.076382,1813,1627
+subclase,A05331,Reparación de artefactos para el hogar,0.031319,501,466
+subclase,A05411,"Artículos de metal para la cocina: batería, cubierto y otros",0.207909,1979,1716
+subclase,A05412,"Loza, cristalería y cerámica",0.124185,2236,1858
+subclase,A05413,Artículos de plástico y madera para la cocina,0.056919,1571,1446
+subclase,A05414,Otros artículos no eléctricos de materiales diversos,0.035453,469,465
+subclase,A05511,Herramientas eléctricas y mecánicas,0.111668,1057,952
+subclase,A05512,Alquiler y reparación de herramientas eléctricas y mecánicas,0.005993,88,88
+subclase,A05521,Herramientas pequeñas y artículos de ferretería para la vivienda y el jardín,0.02572,1191,1059
+subclase,A05522,Materiales eléctricos  y de iluminación,0.179548,3745,3193
+subclase,A05523,Alquiler y reparación de herramientas pequeñas,0.000674,32,32
+subclase,A05611,Productos de limpieza,0.990644,19375,9115
+subclase,A05612,Utensilios de limpieza,0.126887,5078,4123
+subclase,A05613,Otros artículos descartables y otros para el hogar,0.180249,5706,4658
+subclase,A05621,"Servicio doméstico (limpieza, cocina, planchado y cuidado de niños)",1.6508,1960,1822
+subclase,A05622,"Otros servicios domésticos (jardinero, chofer, mayordomo, etc..)",0.176556,851,803
+subclase,A05623,"Limpieza de textiles para el hogar (manteles, sábanas, etc..)",0.001033,80,78
+subclase,A05624,Otros servicios para el hogar,0.01001,69,62
+subclase,A06111,Productos farmacéuticos,2.395623,9926,5712
+subclase,A06121,Elementos para los primeros auxilios y otros productos médicos,0.056513,954,781
+subclase,A06131,Artefactos y equipos terapéuticos y sus reparaciones,0.262279,2351,2164
+subclase,A06211,Consultas médicas,0.336927,5725,4398
+subclase,A06221,Servicios odontológicos,0.445204,2133,1930
+subclase,A06231,Servicios auxiliares para pacientes ambulatorios,0.538985,4207,3140
+subclase,A06311,"Internaciones, cirugías y partos",0.119885,452,438
+subclase,A06411,Seguros relacionados con la salud,2.290281,3023,2899
+subclase,A07111,Compra de automóviles.,4.639358,1282,1264
+subclase,A07112,Venta de automóviles.,-1.812901,807,800
+subclase,A07121,Compra de motocicletas,0.224735,515,508
+subclase,A07122,Venta de motocicletas,-0.073001,148,148
+subclase,A07131,Compra de bicicletas,0.031077,220,218
+subclase,A07132,Venta de bicicletas,-0.003568,45,45
+subclase,A07141,Compra de otros vehículos,0.034155,10,10
+subclase,A07142,Venta de otros vehículos,-0.018066,9,9
+subclase,A07211,Piezas de repuesto y accesorios para equipo de transporte personal,0.182329,1980,1730
+subclase,A07221,Nafta,5.203246,11718,9323
+subclase,A07222,Diesel,0.91604,1076,1000
+subclase,A07223,GNC,0.346702,889,808
+subclase,A07224,Otros combustibles,0.01523,46,43
+subclase,A07231,Conservación y reparación de equipos de transporte personal,0.965229,6462,4910
+subclase,A07241,Otros servicios relativos al equipo de transporte personal,0.463739,2212,1763
+subclase,A07311,Transporte ferroviario de pasajeros,0.175184,2662,1617
+subclase,A07321,Transporte automotor de pasajeros,2.479317,22752,11859
+subclase,A07331,Transporte aéreo de pasajeros,0.48424,726,684
+subclase,A07341,Transporte acuático de pasajeros,0.011277,59,55
+subclase,A07351,Transporte combinado de pasajeros,0.005308,84,72
+subclase,A07361,Otros servicios de transporte,0.029413,421,420
+subclase,A08111,Servicios postales,0.005823,144,141
+subclase,A08211,Equipos telefónicos y de facsímile,0.566734,3530,3225
+subclase,A08311,Servicio de teléfonos fijos,0.699751,8553,8478
+subclase,A08312,Servicio de telefonía móvil,2.470606,19983,15758
+subclase,A08313,Otros servicios telefónicos,1.394679,11032,10958
+subclase,A09111,Equipos de TV y reproductores audiovisuales.,0.432426,1376,1351
+subclase,A09112,"Equipos de radio, minicomponentes, etc..",0.054974,540,522
+subclase,A09121,"Equipo fotográfico, videocámaras, de filmación y proyección e instrumentos ópticos",0.023973,84,81
+subclase,A09131,"Equipos de computación, calculadoras, agendas electrónicas y accesorios",0.214152,1149,1042
+subclase,A09141,Elementos para grabar.,0.046728,532,517
+subclase,A09142,Elementos grabados.,0.010543,309,300
+subclase,A09151,"Reparación de equipos audio-visuales, fotográficos y de procesamiento de información",0.015143,279,270
+subclase,A09211,Equipos relacionados con la recreación y el deporte en exteriores,0.02126,21,21
+subclase,A09212,Equipos relacionados con la recreación y el deporte en interiores,0.003429,13,12
+subclase,A09221,Instrumentos musicales,0.021165,165,159
+subclase,A09231,Reparación de equipos para la recreación,0.002927,35,35
+subclase,A09311,"Juegos, juguetes y aficiones",0.670906,3609,2764
+subclase,A09321,"Equipos para el deporte, campamento y recreación al aire libre",0.380383,1081,986
+subclase,A09331,"Plantas, flores y artículos para jardinería",0.093264,1531,1305
+subclase,A09341,"Mascota, servicios veterinarios y productos conexos.",0.850563,8867,8378
+subclase,A09351,"Mascota, servicios veterinarios y productos conexos.",0.190453,1257,1183
+subclase,A09411,Servicios recreativos y deportivos,0.851163,4993,3975
+subclase,A09421,"Cines, teatros, conciertos, variedades de espectáculos de sonidos y luces",2.566725,18328,16036
+subclase,A09431,Juegos de azar,0.021802,454,432
+subclase,A09511,Libros no escolares,0.223659,1749,1639
+subclase,A09512,Libros escolares,0.294076,1752,1592
+subclase,A09521,Diarios y periódicos,0.109114,1187,1062
+subclase,A09531,Materiales impresos diversos,0.012469,179,177
+subclase,A09541,"Papel, útiles de oficina y materiales de dibujo",0.316544,5179,2844
+subclase,A09611,Paquetes turísticos todo incluido,1.187398,1051,925
+subclase,A10111,"Enseñanza infantil, preescolar y primaria",1.474009,3090,2129
+subclase,A10211,Enseñanza secundaria,0.694085,1745,1389
+subclase,A10311,Enseñanza superior,0.484657,1027,792
+subclase,A10411,Enseñanza no atribuible a ningún nivel,0.436338,1852,1739
+subclase,A11111,Alimentos y bebidas consumidas fuera del Hogar,2.941151,15877,6077
+subclase,A11112,Comidas listas para llevar,2.8142,20893,9352
+subclase,A11121,"Alimentos y bebidas comprados y consumidos en comedores escolares, universitarios o fabriles",0.428109,2253,1320
+subclase,A11211,"Servicios de alojamiento en hoteles, pensiones, hostel, albergues",0.377746,879,841
+subclase,A12111,Servicio de peluquería y cuidado personal,0.856892,12116,9075
+subclase,A12121,Aparatos eléctricos para el cuidado personal,0.10178,896,880
+subclase,A12131,Artículos descartables para el cuidado personal,0.734469,10273,7639
+subclase,A12132,Artículos de tocador,0.945921,12813,7296
+subclase,A12133,Artículos de belleza,0.01067,329,310
+subclase,A12311,Joyería y relojes,0.071069,737,700
+subclase,A12321,"Artículos de marroquinería, carteras, bolsos y artículos de viaje",0.203089,2329,2102
+subclase,A12411,Residencias y geriátricos,0.147142,63,63
+subclase,A12412,Otros servicios sociales,0.18169,226,172
+subclase,A12511,Seguro de vida,0.06849,738,736
+subclase,A12521,Seguros relacionados con la vivienda,0.03653,1892,1808
+subclase,A12541,Seguros relacionados con el transporte,0.646159,7566,7528
+subclase,A12551,Otros seguros,0.023853,125,124
+subclase,A12621,Otros servicios financieros,0.048473,1655,1510
+subclase,A12711,Otros servicios n.e.p.,0.341606,1872,1609
+articulo,A0111101,Facturas y churros,0.220743,3371,2953
+articulo,A0111102,"Galletas, grisines y tostadas",0.066883,1565,1437
+articulo,A0111103,Galletitas de agua envasadas,0.176234,4700,4358
+articulo,A0111104,Galletitas de agua sueltas,0.007428,221,215
+articulo,A0111105,Galletitas dulces envasadas,0.374968,7691,6286
+articulo,A0111106,Galletitas dulces sueltas,0.006513,195,185
+articulo,A0111107,Galletitas de otro tipo,0.076057,1670,1542
+articulo,A0111108,Masas secas o finas,0.014431,109,106
+articulo,A0111109,Pan envasado en rebanadas blanco,0.080029,1085,1042
+articulo,A0111110,Pan envasado en rebanadas integral,0.040881,690,655
+articulo,A0111111,Pan tipo francés fresco en piezas,1.069898,20188,15329
+articulo,A0111112,Pan integral fresco en piezas,0.02019,517,480
+articulo,A0111113,Pan para hamburguesas - pebetes - panchos,0.049508,1136,1082
+articulo,A0111114,Pan rallado,0.044015,1823,1790
+articulo,A0111115,"Pancitos, bollitos, figazzitas saborizados",0.004818,137,133
+articulo,A0111116,Panes y panecillos frescos de otro tipo,0.100759,3179,2669
+articulo,A0111117,Panes y panecillos precocidos y congelados,0.003012,68,68
+articulo,A0111118,Pan blanco de molde por pieza,0.009328,157,154
+articulo,A0111119,"Tortas, tartas, pan dulce",0.162195,1561,1428
+articulo,A0111120,Otros productos de panadería y repostería,0.041122,1148,1005
+articulo,A0111121,Surtidos de productos de panadería y pastelería,0.025089,418,331
+articulo,A0111201,Arroz blanco,0.205788,7768,7403
+articulo,A0111202,Arroz integral,0.00601,134,132
+articulo,A0111203,Otros arroces con aditamentos,0.001551,21,21
+articulo,A0111204,Fideos de arroz,0.000921,15,14
+articulo,A0111205,Avena,0.009085,253,251
+articulo,A0111206,Cereales en grano,0.008695,360,357
+articulo,A0111207,Cereales inflados,0.040976,1057,1008
+articulo,A0111208,Féculas,0.005432,170,167
+articulo,A0111209,Harina de maíz,0.02951,1249,1230
+articulo,A0111210,Harina de trigo,0.134567,3910,3750
+articulo,A0111211,"Mezcla de harina para pizza, ñoquis, torta frita",0.014191,278,277
+articulo,A0111212,Mezcla de cereales y fibras o frutas,0.007474,68,65
+articulo,A0111213,Sémola y semolín,0.003595,185,180
+articulo,A0111214,Harinas integrales,0.004829,81,80
+articulo,A0111215,Semillas,0.00467,103,100
+articulo,A0111216,"Otras harinas, cereales y fibras",0.002412,21,21
+articulo,A0111217,"surtidos de harinas, arroz, cereales y fibras",0.003256,10,9
+articulo,A0111301,Canelones,0.005623,43,43
+articulo,A0111302,Empanadas preparadas sin cocinar,0.005952,25,25
+articulo,A0111303,Fideos frescos,0.038518,600,589
+articulo,A0111304,Fideos secos,0.34099,8945,8401
+articulo,A0111305,Ñoquis frescos,0.02024,235,233
+articulo,A0111306,Pastas deshidratadas con y sin relleno,0.013075,174,172
+articulo,A0111307,Pizzas preparadas sin cocinar,0.024981,131,129
+articulo,A0111308,Pre-pizza,0.071319,1915,1881
+articulo,A0111309,Ravioles frescos,0.149389,1437,1423
+articulo,A0111310,"Tapas frescas para canelones, panqueques, lasagnas, etc.",0.001771,21,21
+articulo,A0111311,Tapas frescas para empanadas y pastelitos,0.062525,1362,1333
+articulo,A0111312,Tapas frescas para tartas,0.055466,1547,1518
+articulo,A0111314,"Rapiditas, fajitas, etc.",0.005916,82,81
+articulo,A0111315,"Otras pastas frescas rellenas,  tortelletis,  fideos rellenos, panzzotis, agnolottis, capellettis, sorrentinos, etc.",0.032144,220,218
+articulo,A0111316,Otros alimentos semipreparados en base a pastas,0.002612,11,11
+articulo,A0111317,Surtidos de pastas,0.002267,10,10
+articulo,A0112101,Aguja,0.062044,784,755
+articulo,A0112102,Asado,0.636794,2298,2250
+articulo,A0112103,Bife ancho,0.170623,1011,990
+articulo,A0112104,Bife angosto,0.236021,2134,2082
+articulo,A0112105,Bife de chorizo,0.04155,237,232
+articulo,A0112106,bola de lomo,0.223185,2083,2011
+articulo,A0112107,Carnaza común,0.081775,904,871
+articulo,A0112108,Carne picada,0.741979,7826,7437
+articulo,A0112109,Cuadrada,0.138201,883,872
+articulo,A0112110,Cuadril,0.224166,1312,1279
+articulo,A0112111,Falda,0.039861,358,353
+articulo,A0112112,Hueso con carne,0.140293,2023,1972
+articulo,A0112113,Hueso sin carne,0.00682,218,214
+articulo,A0112114,Lomo,0.070628,414,405
+articulo,A0112115,Matambre - cima,0.05668,256,254
+articulo,A0112116,Nalga,0.401192,2870,2773
+articulo,A0112117,Paleta,0.202443,1313,1263
+articulo,A0112118,Palomita,0.015229,89,86
+articulo,A0112119,Peceto,0.076969,413,407
+articulo,A0112120,Roast beef,0.091525,571,562
+articulo,A0112121,Vacío,0.156042,720,715
+articulo,A0112122,Otros cortes,0.079842,814,797
+articulo,A0112123,Hígado,0.022624,532,526
+articulo,A0112124,Lengua de vaca,0.004585,41,41
+articulo,A0112125,Mondongo,0.009385,143,142
+articulo,A0112126,Riñón,0.004152,60,60
+articulo,A0112127,Otras achuras y menudencias vacunas,0.017377,170,167
+articulo,A0112128,Hamburguesas para cocinar (semipreparados),0.196,1898,1845
+articulo,A0112129,Milanesas para cocinar (semipreparados),0.302237,2444,2386
+articulo,A0112130,Otros alimentos semipreparados en base a carne para cocinar,0.004514,91,91
+articulo,A0112131,Surtidos de carne fresca vacuna,0.136891,423,393
+articulo,A0112201,"Pollo entero, medio pollo",0.583751,4959,4728
+articulo,A0112202,Pollo trozado,0.634085,6463,6165
+articulo,A0112203,Otras aves,0.001681,19,19
+articulo,A0112204,Menudencias de ave,0.035399,772,752
+articulo,A0112205,Hamburguesas de pollo,0.027199,316,308
+articulo,A0112206,Supremas de pollo rebozadas,0.563071,4955,4808
+articulo,A0112207,"Preparados de pollo: Formitas, patitas, etc.",0.038759,283,279
+articulo,A0112208,Otros alimentos semipreparados en base a pollo para cocinar,0.014257,113,112
+articulo,A0112209,Surtidos de carne de ave,0.004314,23,22
+articulo,A0112301,Lechón entero o medio,0.027413,58,58
+articulo,A0112302,Costeleta - chuleta de cerdo,0.108146,843,828
+articulo,A0112303,Paleta de cerdo,0.010779,97,95
+articulo,A0112304,Lomo cerdo,0.008427,57,57
+articulo,A0112305,Carré de cerdo,0.029639,196,194
+articulo,A0112306,Pechito de cerdo,0.036443,157,156
+articulo,A0112307,Otros cortes de carne porcina,0.082962,381,376
+articulo,A0112308,"Ovino y caprino, entero o por corte",0.026006,137,134
+articulo,A0112309,"Achuras y menudencias, porcinas y ovinas",0.001998,40,38
+articulo,A0112310,Otros alimentos semipreparados en base a carne porcina u ovina,0.006056,61,61
+articulo,A0112311,Surtidos de carne porcina u ovina,0.00585,17,17
+articulo,A0112401,Otras carnes frescas o congeladas,0.006052,19,18
+articulo,A0112501,Chorizo fresco,0.155432,2129,2087
+articulo,A0112502,Morcilla,0.024172,544,540
+articulo,A0112503,Salchicha criolla,0.009723,151,148
+articulo,A0112504,Salchicha tipo viena con y sin piel,0.10832,2513,2430
+articulo,A0112505,Otros embutidos frescos,0.003468,54,54
+articulo,A0112506,Surtidos de embutidos frescos,0.00139,12,12
+articulo,A0112507,Bondiola,0.007005,98,98
+articulo,A0112508,Jamón cocido,0.138488,2369,2246
+articulo,A0112509,Jamón crudo,0.024331,249,244
+articulo,A0112510,Lomito,0.004985,78,77
+articulo,A0112511,Matambre (fiambre),0.004461,50,50
+articulo,A0112512,Mortadela,0.026653,839,822
+articulo,A0112513,Paleta (fiambre),0.055858,1550,1487
+articulo,A0112514,"Panceta fresca, salada, ahumada",0.007143,139,138
+articulo,A0112515,Salame,0.038318,920,897
+articulo,A0112516,Salamín,0.022501,292,290
+articulo,A0112517,Salchichón,0.003022,117,116
+articulo,A0112518,Otros fiambres,0.010704,238,237
+articulo,A0112519,Surtidos de fiambres,0.054367,570,536
+articulo,A0112520,"Carnes en conserva, escabeches",0.000316,8,8
+articulo,A0112521,Paté de foie - ave en lata,0.00625,193,191
+articulo,A0112522,Picadillo de carne en lata,0.010298,603,594
+articulo,A0112523,Otras pastas de carne,0.002658,50,50
+articulo,A0112524,Surtidos de procesados en base a carne,5.3e-05,3,3
+articulo,A0113101,Atún - lomo de atún- salmón- congrio,0.025741,72,72
+articulo,A0113102,Brótola- lenguado,0.004211,14,14
+articulo,A0113103,Merluza,0.114485,797,788
+articulo,A0113104,Pejerrey,0.003166,16,16
+articulo,A0113105,Surubí,0.001876,21,21
+articulo,A0113106,Otros pescados de mar,0.008911,52,51
+articulo,A0113107,Otros pescados de río,0.019072,122,120
+articulo,A0113108,"Almejas, berberechos, mejillones, cholgas, vieiras",0.004246,21,21
+articulo,A0113109,Calamares,0.00666,31,31
+articulo,A0113110,Langostinos y camarones,0.003964,22,22
+articulo,A0113111,Otros mariscos,0.001507,8,8
+articulo,A0113112,Filet preparado para cocinar,0.008963,85,85
+articulo,A0113113,Semipreparados congelados en base a pescado y mariscos,0.019283,201,200
+articulo,A0113114,"Surtidos de pescados y mariscos frescos, congelados y semipreparados",0.003086,23,23
+articulo,A0113201,Atún en conserva,0.093733,1362,1334
+articulo,A0113202,Caballa en conserva,0.00726,227,224
+articulo,A0113203,Filet de anchoas,0.001741,27,27
+articulo,A0113204,Mariscos en conserva,0.000447,5,5
+articulo,A0113205,Sardinas en conserva,0.002655,82,81
+articulo,A0113206,Otras conservas de pescado,0.001917,22,22
+articulo,A0113207,Surtidos de pescados y mariscos en conserva,0.000759,6,6
+articulo,A0114101,Leche común entera,0.415252,6750,6088
+articulo,A0114102,Leche común descremada,0.102937,1607,1472
+articulo,A0114103,Leche larga vida entera,0.109749,1384,1286
+articulo,A0114104,Leche larga vida descremada,0.034121,463,440
+articulo,A0114105,Leche en polvo entera o descremada,0.090692,913,898
+articulo,A0114106,"Leches condensadas, evaporadas",0.002006,36,36
+articulo,A0114107,Leches preparadas con aditamentos,0.023175,476,442
+articulo,A0114108,Otras leches fluidas,2.3e-05,2,2
+articulo,A0114109,Leche de soja,0.000538,19,19
+articulo,A0114110,Leches vegetales,0.000866,12,12
+articulo,A0114112,Leche en polvo fortificada para lactantes,0.021654,65,65
+articulo,A0114113,Leche fluida fortificada para lactantes,0.028063,69,63
+articulo,A0114201,Queso crema para untar,0.147987,2092,2009
+articulo,A0114202,Queso de máquina,0.151718,3267,3109
+articulo,A0114203,Queso doble crema - cuartirolo,0.492848,6985,6592
+articulo,A0114204,Queso fontina - gouda - chubut - edan - fymbo,0.014783,162,160
+articulo,A0114205,Queso fundido,0.001692,25,25
+articulo,A0114206,Queso paté-gras - mar del plata,0.029258,264,258
+articulo,A0114207,Queso port salut,0.05137,398,385
+articulo,A0114208,Queso para rallar,0.072309,1135,1101
+articulo,A0114209,Queso rallado,0.113795,2712,2617
+articulo,A0114210,Muzzarella,0.055373,375,366
+articulo,A0114211,Ricota,0.007994,114,113
+articulo,A0114212,Otros quesos,0.027082,298,291
+articulo,A0114213,Surtidos de quesos,0.007232,30,29
+articulo,A0114301,Crema de leche,0.073561,1503,1431
+articulo,A0114302,Yogur natural o saborizado,0.297647,5879,5257
+articulo,A0114303,Yogur con aditamentos,0.034877,465,442
+articulo,A0114304,Dulce de leche,0.0705,1687,1656
+articulo,A0114305,Postres lácteos,0.063435,936,879
+articulo,A0114306,Otros productos lácteos,0.000304,15,13
+articulo,A0114307,Surtidos de productos lácteos,0.000726,7,7
+articulo,A0114401,Huevos de gallina,0.356052,9974,9227
+articulo,A0114402,Otros huevos,0.000868,29,27
+articulo,A0115101,Aceite mezcla,0.044273,909,892
+articulo,A0115102,Aceite de girasol,0.278411,4801,4688
+articulo,A0115103,Aceite de maíz,0.010267,131,131
+articulo,A0115104,Aceite de oliva,0.04337,254,251
+articulo,A0115105,Aceite de soja,0.000903,16,15
+articulo,A0115106,Otros aceites,0.001172,22,22
+articulo,A0115107,Surtidos de aceites,0.000194,7,6
+articulo,A0115201,Grasa porcina,0.001561,45,45
+articulo,A0115202,Grasa vacuna,0.007242,335,332
+articulo,A0115203,Margarina,0.008097,213,211
+articulo,A0115204,Otras grasas,0.000389,4,4
+articulo,A0115205,Surtidos de grasa para la cocina,4.6e-05,3,3
+articulo,A0115301,Manteca,0.117546,2320,2250
+articulo,A0116101,Ananá,0.003532,101,100
+articulo,A0116102,Banana,0.224434,6412,6057
+articulo,A0116103,"Cerezas, guindas frescas",0.008808,161,155
+articulo,A0116104,Ciruela,0.016293,468,454
+articulo,A0116105,Damasco,0.002027,50,49
+articulo,A0116106,Durazno,0.036286,921,891
+articulo,A0116107,Frutillas frescas,0.033303,484,474
+articulo,A0116108,Kiwi fresco,0.01104,242,237
+articulo,A0116109,Limón,0.040052,2059,1995
+articulo,A0116110,Mandarina,0.062151,1844,1765
+articulo,A0116111,Manzana,0.162922,4669,4443
+articulo,A0116112,Melón fresco,0.01491,258,254
+articulo,A0116113,Naranja,0.111223,3534,3414
+articulo,A0116114,Palta fresca,0.027643,582,568
+articulo,A0116115,Pelón fresco,0.005001,129,127
+articulo,A0116116,Pera,0.038072,1232,1203
+articulo,A0116117,Pomelo fresco,0.00879,223,219
+articulo,A0116118,Sandia fresca,0.012926,258,253
+articulo,A0116119,Uva fresca,0.026709,644,624
+articulo,A0116120,Otras frutas frescas,0.003506,82,80
+articulo,A0116121,Frutas congeladas,1.6e-05,2,2
+articulo,A0116122,Surtidos de frutas frescas o congeladas,0.040353,513,495
+articulo,A0116201,Ananá en almíbar o en conserva,0.002414,66,66
+articulo,A0116202,Duraznos en almíbar o en conserva,0.030881,760,748
+articulo,A0116203,Ensalada de frutas en almíbar o  en conserva,0.003535,83,81
+articulo,A0116204,Otras frutas en conserva,0.001683,33,33
+articulo,A0116205,Frutas secas,0.036616,352,340
+articulo,A0116206,Ciruelas disecadas,0.001291,30,30
+articulo,A0116207,Pasas de uva,0.004062,118,117
+articulo,A0116208,Otras frutas disecadas,0.00236,28,27
+articulo,A0116209,"Surtidos de frutas procesadas, secas o en conserva",0.000432,11,10
+articulo,A0117101,Acelga fresca,0.040022,1886,1856
+articulo,A0117102,Ají fresco,0.095961,4827,4629
+articulo,A0117103,Ajo,0.020619,1746,1722
+articulo,A0117104,"Albahaca, perejil fresco",0.010179,1159,1140
+articulo,A0117105,Alcauciles,0.001553,27,26
+articulo,A0117106,"Apio, hinojo fresco",0.00628,475,472
+articulo,A0117107,Arvejas frescas,0.0029,203,197
+articulo,A0117108,Batata fresca,0.024396,1038,1024
+articulo,A0117109,Berenjenas frescas,0.018781,559,555
+articulo,A0117110,Cebolla común fresca,0.182768,10120,9543
+articulo,A0117111,"Cebolla de verdeo, puerro fresco",0.018926,1124,1094
+articulo,A0117112,"Coliflor, brócoli fresco",0.016219,369,364
+articulo,A0117113,Chauchas frescas,0.006401,275,272
+articulo,A0117114,Choclo fresco,0.02583,1131,1115
+articulo,A0117115,Espinaca fresca,0.020578,568,558
+articulo,A0117116,Hongos,0.004494,78,78
+articulo,A0117117,Lechuga fresca,0.130201,6121,5825
+articulo,A0117118,Mandioca fresca,0.006355,307,296
+articulo,A0117119,Papa fresca,0.387629,13044,11968
+articulo,A0117120,Pepino fresco,0.006664,283,277
+articulo,A0117121,Rabanitos,0.000993,45,45
+articulo,A0117122,"Radicheta, radicha, rúcula fresca",0.018511,628,605
+articulo,A0117123,Remolacha fresca,0.009518,519,516
+articulo,A0117124,Repollo fresco,0.011895,524,513
+articulo,A0117125,Tomate perita fresco,0.140463,6090,5697
+articulo,A0117126,Tomate redondo fresco,0.189365,6337,5929
+articulo,A0117127,Tomate Cherry,0.013155,271,265
+articulo,A0117128,"Verdurita, jardinera, ensaladas varias frescas",0.029794,487,466
+articulo,A0117129,Zanahoria fresca,0.095475,6577,6334
+articulo,A0117130,Zapallitos frescos,0.048436,1855,1822
+articulo,A0117131,Zapallo fresco,0.093102,4577,4479
+articulo,A0117132,Otras verduras y tubérculos frescos,0.004789,128,126
+articulo,A0117133,Otras legumbres frescas,0.000365,13,13
+articulo,A0117134,Aceitunas,0.023517,881,864
+articulo,A0117201,Verduras congeladas,0.011775,113,111
+articulo,A0117202,Papas y otros tubérculos congelados,0.023237,179,171
+articulo,A0117203,Legumbres congeladas,0.002087,48,47
+articulo,A0117204,Milanesa de soja,0.027744,259,253
+articulo,A0117205,Semipreparados frescos o congeladas en base a verduras para cocinar,0.008213,55,53
+articulo,A0117206,"Surtidos de verduras, tubérculos y legumbres frescas o congeladas",0.112972,1063,976
+articulo,A0117301,Arvejas secas,0.001684,87,84
+articulo,A0117302,Lentejas secas,0.01628,506,503
+articulo,A0117303,Porotos secos,0.004943,177,176
+articulo,A0117304,Otras legumbres secas,0.001957,40,40
+articulo,A0117305,Arvejas en conserva,0.021903,1356,1328
+articulo,A0117306,Choclo en conserva,0.016962,609,606
+articulo,A0117307,Lentejas en conserva,0.00447,153,152
+articulo,A0117308,Porotos en conserva,0.001508,48,48
+articulo,A0117309,Otras legumbres en conserva,0.000903,39,39
+articulo,A0117310,Tomates en conserva,0.166224,6070,5720
+articulo,A0117311,Verduras en conserva,0.015725,257,254
+articulo,A0117312,Polvo para puré de papa o batata deshidratado,0.021348,480,470
+articulo,A0117313,Polvo para puré zapallo deshidratado,9.1e-05,4,4
+articulo,A0117314,Otras verduras deshidratadas,0.000944,10,10
+articulo,A0117315,"Surtidos de verduras, tubérculos y legumbres secas o en conservas y derivadas",0.001705,35,33
+articulo,A0118101,Azúcar,0.164651,5298,5090
+articulo,A0118102,Edulcorante,0.040547,739,732
+articulo,A0118201,Dulce de batata,0.016473,473,463
+articulo,A0118202,Dulce de membrillo,0.011916,322,316
+articulo,A0118203,"Mermeladas, otros dulces y jaleas",0.064594,1409,1388
+articulo,A0118204,Miel y similares,0.011461,201,201
+articulo,A0118205,"Surtidos de dulces, mermeladas y miel",0.000931,19,18
+articulo,A0118301,Helado individual,0.08944,1481,1239
+articulo,A0118302,Helado envasado por kilo o litro,0.116712,843,780
+articulo,A0118303,Helado suelto,0.129871,721,659
+articulo,A0118401,Alfajores,0.12457,3621,3005
+articulo,A0118402,Barra de cereales,0.024659,544,498
+articulo,A0118403,Bombones y bocaditos de chocolate,0.02099,351,330
+articulo,A0118404,Caramelos o confites,0.041513,1931,1705
+articulo,A0118405,Chicles,0.026515,1492,1328
+articulo,A0118406,Chocolate para taza/repostería,0.012862,174,170
+articulo,A0118407,Chocolates y chocolatines,0.086203,1397,1231
+articulo,A0118408,Chupetines,0.005282,408,373
+articulo,A0118409,Obleas cubiertas con chocolate o con confituras,0.013798,352,329
+articulo,A0118410,Pastillas en paquete,0.009961,381,360
+articulo,A0118411,Turrón,0.030139,1010,943
+articulo,A0118412,Otras golosinas y confituras,0.037224,851,766
+articulo,A0118413,Otros preparados de chocolate,0.035444,423,396
+articulo,A0118414,Surtidos de chocolates y otros dulces,0.001088,12,12
+articulo,A0119101,Sal fina,0.031982,1738,1722
+articulo,A0119102,Sal gruesa,0.006904,394,392
+articulo,A0119103,Ají molido,0.001785,105,105
+articulo,A0119104,Comino,0.001262,158,156
+articulo,A0119105,Orégano,0.010204,612,609
+articulo,A0119106,Pimentón,0.005273,453,448
+articulo,A0119107,Pimienta,0.005549,214,213
+articulo,A0119108,Otras especias,0.017844,856,844
+articulo,A0119109,Surtido de sal y especias,0.002651,59,57
+articulo,A0119110,Ketchup,0.009366,324,321
+articulo,A0119111,Mayonesa,0.106377,3438,3327
+articulo,A0119112,Mostaza,0.01222,491,489
+articulo,A0119113,Salsa en base a tomate,0.03294,921,892
+articulo,A0119114,Salsas varias,0.008599,139,137
+articulo,A0119115,"Vinagre, aceto balsámico",0.025939,705,699
+articulo,A0119116,Otros aderezos y condimentos,0.00357,104,103
+articulo,A0119117,Surtidos de salsas y condimentos,0.00153,30,30
+articulo,A0119201,Alimentos preparados para niños y bebés,0.000286,5,5
+articulo,A0119202,Caldos concentrados,0.038049,1792,1733
+articulo,A0119203,Levadura,0.010822,763,745
+articulo,A0119204,Polvo para hornear,0.000808,78,78
+articulo,A0119205,"Polvo para bizcochuelo, tortas, scones, budín, brownies",0.015864,279,275
+articulo,A0119206,Polvo para postres y helados,0.022097,788,772
+articulo,A0119207,Productos para repostería,0.009655,174,173
+articulo,A0119208,Sopas concentradas,0.019828,407,397
+articulo,A0119210,"Chizitos, papas fritas, palitos (snacks)",0.122099,2519,2186
+articulo,A0119301,Gastos no discriminados en alimentos,0.108651,116,100
+articulo,A0119302,Gastos no discriminados en alimentos y bebidas no alcohólicas,0.104505,47,43
+articulo,A0121101,Café instantáneo,0.081971,888,880
+articulo,A0121102,Café molido o en grano,0.048931,486,480
+articulo,A0121103,Café en saquitos,0.009938,309,305
+articulo,A0121104,Café en cápsulas o bolsitas para máquinas de café,0.015414,38,36
+articulo,A0121105,Capuchino instantáneo,0.004654,71,71
+articulo,A0121106,Capuchino en saquitos,0.00029,4,4
+articulo,A0121107,Malta instantánea,0.002583,56,56
+articulo,A0121201,"Té común en hebras, en hoja",0.000456,14,14
+articulo,A0121202,Té común en saquitos,0.047028,1753,1718
+articulo,A0121203,Té saborizado,0.008052,239,237
+articulo,A0121301,Yerba mate,0.317875,5447,5304
+articulo,A0121302,Mate cocido en saquitos,0.02015,848,840
+articulo,A0121401,Cacao con o sin azúcar,0.035369,673,656
+articulo,A0121402,Otras infusiones,0.005236,127,125
+articulo,A0121403,Infusiones preparadas listas para consumir,0.020959,239,214
+articulo,A0122101,Agua mineral,0.235444,3450,2918
+articulo,A0122102,Agua potable,0.036488,322,316
+articulo,A0122103,Hielo,0.003726,63,58
+articulo,A0122104,Soda,0.060326,1257,1149
+articulo,A0122201,Gaseosas,1.042544,16356,10809
+articulo,A0122301,Aperitivo sin alcohol en base a hierbas,0.024269,501,480
+articulo,A0122302,Jugos y refrescos en polvo para preparar bebidas,0.162875,5758,5125
+articulo,A0122303,Jugos y refrescos líquidos para preparar bebidas,0.011977,359,342
+articulo,A0122304,Jugos y refrescos para beber sin diluir,0.114029,2599,2235
+articulo,A0122305,jugos en base de soja saborizados,0.006972,331,308
+articulo,A0122306,Aguas saborizadas frutales,0.124897,2691,2306
+articulo,A0122307,"Bebidas isotónicas, energizantes",0.021803,385,354
+articulo,A0122401,"Surtidos de agua mineral, bebidas gaseosas y jugos",0.000146,4,4
+articulo,A0123101,Gastos no discriminados en bebidas no alcohólicas,0.000137,1,1
+articulo,A0211101,"Ginebra, caña, grapa",0.001041,9,9
+articulo,A0211102,Whisky,0.009586,30,29
+articulo,A0211103,Licores,0.001797,26,26
+articulo,A0211104,Otras bebidas destiladas,0.01027,66,65
+articulo,A0211105,Surtidos de bebidas destiladas,0.000436,1,1
+articulo,A0212201,Vino común,0.114535,1625,1476
+articulo,A0212202,Vino fino,0.311036,1370,1255
+articulo,A0212203,Vinos dulces o postre o espirituosos,0.0022,20,20
+articulo,A0212204,Aperitivos,0.072689,456,445
+articulo,A0212205,Sidra,0.021007,267,255
+articulo,A0212206,Vino espumante,0.028247,71,69
+articulo,A0212207,Otros vinos espumantes,0.002135,28,28
+articulo,A0212208,Surtido de vinos,6.7e-05,1,1
+articulo,A0213301,Cerveza,0.45993,3939,3258
+articulo,A0214401,Gastos en bebidas alcohólicas sin discriminar,0.000434,3,3
+articulo,A0221101,Cigarrillos,0.91408,5283,4329
+articulo,A0221102,"Cigarros, cigarritos, tabaco",0.0046,47,47
+articulo,A0221103,Hojas de coca,0.00839,160,146
+articulo,A0311101,Telas de algodón con o sin mezcla,0.030966,365,365
+articulo,A0311102,Telas de lana con o sin mezcla,0.003601,41,41
+articulo,A0311103,Sintético puro,0.015202,130,130
+articulo,A0311104,Otras telas,0.025755,246,246
+articulo,A0311201,Fibra sintética para tejer,0.007013,38,38
+articulo,A0311202,Hilo para tejer,0.004975,130,130
+articulo,A0311203,Lana con mezcla para tejer,0.011519,175,175
+articulo,A0311204,Lana pura para tejer,0.008224,114,114
+articulo,A0311205,Otros hilados para tejer,0.001705,39,39
+articulo,A0312101,Camisa para hombres,0.237199,1510,1508
+articulo,A0312102,"Remera, chomba, polera para hombres",0.302931,2624,2622
+articulo,A0312103,Pantalón de jean para hombres,0.34565,2077,2076
+articulo,A0312104,Pantalón de vestir para hombres,0.087266,449,449
+articulo,A0312105,"Pulover, chaleco, para hombres",0.057461,375,375
+articulo,A0312106,Equipo de deporte para hombres,0.039022,186,186
+articulo,A0312107,"Joggings (pantalón y/o buzo, campera)  para hombres",0.164707,903,902
+articulo,A0312108,"Short, bermuda, traje de baño, malla para hombre",0.084503,711,710
+articulo,A0312109,"Saco sport, blazer para hombres",0.024687,69,69
+articulo,A0312110,"Traje, ambo para hombres",0.066082,89,89
+articulo,A0312111,"Campera, anorak para hombres",0.194401,597,595
+articulo,A0312112,"Sobretodo, impermeable y otros abrigos",0.010963,32,32
+articulo,A0312113,Otras prendas exteriores para hombres,0.037679,173,172
+articulo,A0312201,"Blusa, camisa para mujeres",0.168491,1409,1409
+articulo,A0312202,"Remera, polera, para mujeres",0.246511,2515,2511
+articulo,A0312203,Pantalón de jean para mujeres,0.289381,1853,1853
+articulo,A0312204,Pantalón de vestir para mujeres,0.064258,467,467
+articulo,A0312205,"Pollera, pollera-pantalón para mujeres",0.029644,326,326
+articulo,A0312206,"Vestido, jumper, conjunto de blusa y pollera para mujeres",0.124403,751,751
+articulo,A0312207,"Pullover, chaleco, polerón para mujeres",0.087822,495,495
+articulo,A0312208,"Joggings (pantalón y/o buzo, campera)  para mujeres",0.071192,523,523
+articulo,A0312209,"Equipo de deporte: malla de gimnasia, pantalón deportivo, pollera de tenis, calzas, etc.",0.034923,189,189
+articulo,A0312210,"Short, bermuda para mujeres",0.030221,398,398
+articulo,A0312211,"Traje de baño, malla para mujeres",0.047759,213,213
+articulo,A0312212,"Blazer, saco para mujeres",0.027754,132,132
+articulo,A0312213,Traje para mujeres,0.004539,16,16
+articulo,A0312214,"Campera, anorak para mujeres",0.16346,629,629
+articulo,A0312215,"Tapado, sacón para mujeres",0.022897,97,97
+articulo,A0312216,Impermeable y otros abrigos,0.01335,44,44
+articulo,A0312217,Otras prendas exteriores para mujeres,0.054392,201,201
+articulo,A0312218,"Calzas, leggins (algodón, lycra, etc.) excluye deportivas.",0.074769,869,869
+articulo,A0312301,Batita de bebe,0.009527,150,150
+articulo,A0312302,"Enterito, osito, patas para bebés",0.037724,349,348
+articulo,A0312303,Mantilla para bebés,0.005101,85,85
+articulo,A0312304,"Blusa, camisa para niños y bebés",0.01879,247,247
+articulo,A0312305,"Remera, polera de algodón",0.140311,1642,1641
+articulo,A0312306,"Pantalón de jean, para niños y bebés",0.075228,756,756
+articulo,A0312307,Pantalón de vestir para niños,0.014967,154,154
+articulo,A0312308,Pollera para niñas,0.005521,95,95
+articulo,A0312309,"Vestido, jumper, conjunto para niñas y bebés",0.045048,371,371
+articulo,A0312310,"Pullover, chaleco, saco para niños y bebés",0.02786,235,235
+articulo,A0312311,"Short, bermuda, jardinero para niños y bebés",0.046887,587,587
+articulo,A0312312,"Joggings (pantalón y/o buzo, campera) para niños y bebés",0.127037,989,989
+articulo,A0312313,Equipo de deporte o gimnasia para niños,0.040793,195,195
+articulo,A0312314,"Traje de baño, malla para niños y bebés",0.013892,139,139
+articulo,A0312315,"Guardapolvo, delantal para niños",0.026359,243,243
+articulo,A0312316,"Camperas, tapados, anorak, abrigos para niños y bebés",0.078855,429,428
+articulo,A0312317,Otras prendas exteriores para niños y bebés,0.050265,214,214
+articulo,A0312318,"Calzas (algodón, lycra, etc.)",0.020988,327,327
+articulo,A0312401,Calzoncillo,0.067556,1081,1081
+articulo,A0312402,Camiseta para hombres,0.006412,128,128
+articulo,A0312403,"Medias, zoquetes para hombres",0.029194,856,855
+articulo,A0312404,Pijama para hombres,0.004775,45,45
+articulo,A0312405,Otras prendas interiores para hombres,0.001802,30,30
+articulo,A0312501,Bombacha,0.03115,695,695
+articulo,A0312502,Corpiño,0.025744,412,412
+articulo,A0312503,Conjuntos de bombacha y corpiño,0.071505,724,724
+articulo,A0312504,body – camiseta,0.0038,36,36
+articulo,A0312505,"Camisón, pijama",0.021521,144,144
+articulo,A0312506,"Medias, zoquetes para mujeres",0.015794,500,500
+articulo,A0312507,"Medibachas, panty",0.002311,49,49
+articulo,A0312508,"Otras prendas interiores para mujeres: salto de cama, combinación, enagua, trusas, fajas, salidas de baño, etc.",0.003014,31,31
+articulo,A0312601,Bombacha para niños y bebés,0.009919,312,312
+articulo,A0312602,Calzoncillo para niños,0.010841,273,273
+articulo,A0312603,Camiseta para niños y bebés,0.004616,76,76
+articulo,A0312604,"Camisón, pijama para niños y bebés",0.006565,49,49
+articulo,A0312605,Escarpines para niños y bebés,0.001511,36,36
+articulo,A0312606,"Medias, zoquetes para niños y bebés",0.014504,497,497
+articulo,A0312607,"Pañal, chiripa de tela para bebés",0.009002,108,107
+articulo,A0312608,Otras prendas interiores para niños y bebés,0.005122,59,59
+articulo,A0313101,Babero,0.002974,88,88
+articulo,A0313102,"Bufanda, chalina, pañuelo de cuello, guantes",0.017156,325,325
+articulo,A0313103,Corbata,0.004586,60,60
+articulo,A0313104,Pañuelo de mano,0.001019,50,50
+articulo,A0313105,"Cinturón, tiradores",0.012614,201,201
+articulo,A0313106,"Sombrero, gorro, boina",0.011281,164,164
+articulo,A0313107,Otros accesorios para vestir,0.002748,49,49
+articulo,A0313201,Botones,0.001011,73,73
+articulo,A0313202,Cierres,0.002776,180,180
+articulo,A0313203,Hilo para coser,0.005191,398,398
+articulo,A0314101,Lavandería y lavadero automático de ropa de vestir,0.052954,495,495
+articulo,A0314102,"Tintorería, limpieza a seco de ropa de vestir",0.021834,182,181
+articulo,A0314103,Arreglos y hechuras con modista o sastre,0.021522,303,302
+articulo,A0314104,Alquiler de prendas de vestir y cazado,0.004022,29,29
+articulo,A0321101,Zapatos acordonados para hombres,0.098532,310,309
+articulo,A0321102,Zapatos mocasín para hombres,0.0466,187,187
+articulo,A0321103,Botas de lluvia para hombres,0.003873,18,18
+articulo,A0321104,"Botas, botines para hombres",0.034726,116,116
+articulo,A0321105,"Sandalias, ojotas, chinelas para hombres",0.034989,318,318
+articulo,A0321106,Alpargatas para hombres,0.00512,119,119
+articulo,A0321107,Zapatillas para hombres,0.66092,2255,2251
+articulo,A0321108,Otros calzados para hombres,0.020557,108,108
+articulo,A0321201,Zapatos de vestir para mujeres,0.135691,543,543
+articulo,A0321202,"Sandalias, zuecos para mujeres",0.133064,656,656
+articulo,A0321203,"Botas, botitas de lluvia para mujeres",0.023939,106,106
+articulo,A0321204,"Botas, botitas para mujeres",0.093472,294,294
+articulo,A0321205,"Chinelas, ojotas",0.019784,318,318
+articulo,A0321206,Alpargatas para mujeres,0.005845,92,92
+articulo,A0321207,Zapatillas para mujeres,0.39556,1506,1506
+articulo,A0321208,Otros calzados para mujeres,0.018185,122,122
+articulo,A0321301,Zapatos para niñas,0.059334,365,364
+articulo,A0321302,Zapatos para niños,0.055256,319,319
+articulo,A0321303,"Sandalias, ojotas para niños y bebés",0.033548,340,339
+articulo,A0321304,"Botas, botitas de lluvia para niños y bebés",0.004417,35,35
+articulo,A0321305,"Botas, botitas para niños y bebés",0.010852,62,62
+articulo,A0321306,Alpargatas para niños y bebés,0.002722,20,20
+articulo,A0321307,Zapatillas para niños y bebés,0.278494,1270,1270
+articulo,A0321308,Otros calzados para niños y bebés,0.014866,121,121
+articulo,A0322101,Limpieza de calzado,0.000977,12,12
+articulo,A0322102,Reparación de calzado,0.01651,314,314
+articulo,A0411101,"Alquiler de la vivienda de uso permanente (incluye el gasto de habitación en pensión, hotel, casa de familia, etc.",4.501347,3566,3563
+articulo,A0411102,Gastos del pensionista (habitación y comida),0.042996,39,39
+articulo,A0412201,Alquiler de la vivienda de uso secundario,0.045679,58,58
+articulo,A0412202,Alquiler de la vivienda de uso mixto,0.001352,4,4
+articulo,A0412203,Alquiler de la vivienda ocupada por otro hogar,0.100171,158,155
+articulo,A0412205,"Alquiler temporal de casa, departamento, casa quinta, etc.",0.313713,711,698
+articulo,A0412206,Alquiler tiempo compartido,0.002461,12,12
+articulo,A0431101,Arena/canto rodado,0.029181,1214,1210
+articulo,A0431102,"Cal, cemento",0.037337,1555,1552
+articulo,A0431103,Ladrillo,0.028723,537,537
+articulo,A0431104,Revoque premezclado,0.005712,96,96
+articulo,A0431105,"Madera, listones, placas, tablas",0.01675,224,224
+articulo,A0431106,Cañerías y sus accesorios,0.014584,261,261
+articulo,A0431107,"Grifería: canillas, duchas",0.009189,217,217
+articulo,A0431108,"Artefactos sanitarios y de cocina (bidet, pileta, mesada, bañera, etc.)",0.012829,175,174
+articulo,A0431109,"Carpintería metálica y de madera, ventanas, puertas, rejas, herrajes",0.044591,349,346
+articulo,A0431110,"Membrana para techo, tejas, techado asfáltico",0.017402,225,225
+articulo,A0431111,"Pisos, zócalos, revestimientos",0.048307,335,332
+articulo,A0431112,"Moquette, papel para pared",0.004878,66,66
+articulo,A0431113,Pintura y accesorios,0.084626,1004,997
+articulo,A0431114,"Otros materiales: vidrio, vigueta, placa de yeso (durlok, knauf, etc)",0.033646,410,410
+articulo,A0431115,Gastos no desglosables,0.087465,521,516
+articulo,A0432101,Albañil,0.287302,1265,1260
+articulo,A0432102,Carpintero,0.014382,84,84
+articulo,A0432103,Cerrajero,0.004243,164,164
+articulo,A0432104,Electricista,0.025436,346,346
+articulo,A0432105,Gasista,0.029784,225,225
+articulo,A0432106,Pintor y empapelador,0.091018,303,303
+articulo,A0432107,Plomero,0.04496,511,511
+articulo,A0432108,"Otros servicios: maestro mayor de obra, contratista, yesero, ceramista, colocador de alfombra, pulidor de pisos, poc",0.055415,168,168
+articulo,A0432109,Gastos no desglosables en servicios para la reparación o construcción,0.065809,104,104
+articulo,A0441101,Agua corriente de la vivienda principal,1.0214,17490,17356
+articulo,A0441102,Otros sistemas de aprovisionamiento de agua,0.02624,393,393
+articulo,A0441103,Agua corriente de la vivienda secundaria,0.010001,148,147
+articulo,A0441104,Gastos de  suministro de agua realizados para una vivienda ocupada por otro hogar,0.014126,155,153
+articulo,A0442101,"Recolección de residuos - Barrido de calles, quitado de nieve, hielo, agua de la vivienda principal",0.088334,1557,1557
+articulo,A0442102,"Recolección de residuos - Barrido de calles, quitado de nieve, hielo, agua de la vivienda secundaria",0.001052,12,12
+articulo,A0443101,Cloacas y desagües pluviales,0.016297,297,297
+articulo,A0444101,Gastos comunes (expensas) de la vivienda principal,1.201268,1785,1785
+articulo,A0444102,Gastos comunes (expensas) de la cochera principal,0.012404,56,56
+articulo,A0444103,Abonos para mantenimiento de la vivienda principal,0.004123,30,30
+articulo,A0444104,Gastos comunes (expensas) de la vivienda secundaria,0.02469,51,51
+articulo,A0444105,Gastos comunes (expensas) de la cochera secundaria,0.001893,7,7
+articulo,A0444106,Abonos para mantenimiento de la vivienda secundaria,0.003562,10,10
+articulo,A0444107,"Destapaciones de cañerías, limpieza de pozo ciego y cámara séptica",0.046753,114,114
+articulo,A0444108,Limpieza y desinfección de tanques de agua,0.005702,37,37
+articulo,A0444109,Expensas del tiempo compartido,0.005503,22,22
+articulo,A0451101,Electricidad de la vivienda principal Kw/h,3.417705,20240,20209
+articulo,A0451102,Electricidad (kw) de la vivienda secundaria,0.031847,312,312
+articulo,A0451103,Gastos de electricidad realizados para una vivienda ocupada por otro hogar,0.035314,155,153
+articulo,A0452101,Gas envasado en garrrafas,0.531644,8797,8793
+articulo,A0452102,Gas a granel,0.004824,71,71
+articulo,A0452103,Gas natural por red domiciliaria (m3) de la vivienda principal,1.693218,11826,11795
+articulo,A0452104,Gas envasado en tubo,0.060909,271,271
+articulo,A0452105,Gas natural por red domiciliaria (m3) de la vivienda secundaria,0.010717,153,153
+articulo,A0452106,Gastos de  gas realizados para una vivienda ocupada por otro hogar,0.021188,155,153
+articulo,A0453101,Kerosene,0.00168,32,32
+articulo,A0453102,"Leña, carbón",0.067794,1326,1321
+articulo,A0453103,Otros combustibles para el hogar,0.001623,37,37
+articulo,A0511101,Juego de dormitorio,0.018109,42,42
+articulo,A0511102,Cama,0.036644,235,235
+articulo,A0511103,Colchón o somieres,0.160675,650,650
+articulo,A0511104,"Cómoda, mesa de luz",0.010305,87,86
+articulo,A0511105,"Placard, ropero",0.039854,289,288
+articulo,A0511106,"Cuna, moisés",0.013682,86,86
+articulo,A0511201,Juego de comedor,0.021455,80,80
+articulo,A0511202,Juego de living,0.012363,51,51
+articulo,A0511203,"Mesas de comedor, cocina",0.021792,148,148
+articulo,A0511204,"Sillas, banquetas, bancos",0.030695,269,269
+articulo,A0511205,"Modular, bar, aparador, vitrina, biblioteca",0.021848,177,175
+articulo,A0511206,"Sillón, sofá",0.048926,165,165
+articulo,A0511301,"Amoblamiento para cocina (alacenas, placares, etc.)",0.037933,130,130
+articulo,A0511302,"Muebles de baño (vanitory, placares, etc.)",0.006161,42,42
+articulo,A0511303,"Muebles de jardín de metal, plástico",0.00997,60,60
+articulo,A0511304,"Muebles para bebé: coche de paseo,  babysilla, corralito, andador, catre de baño para bebé",0.008237,93,92
+articulo,A0511305,"Escritorio, mesas para TV, PC, equipos de música",0.011025,106,105
+articulo,A0511306,"Otros muebles: repisa, revistero, etc.",0.013348,149,149
+articulo,A0511401,"Artefactos para iluminación (lámparas, veladores, etc.)",0.019764,652,650
+articulo,A0511402,"Cuadros, espejos, platos, reloj de pared, etc.",0.011841,373,370
+articulo,A0511403,"Otros artículos para decoración (adornos, portarretratos, jarrones, etc.)",0.003867,197,196
+articulo,A0512101,Alfombras (excluye moquete),0.001763,114,114
+articulo,A0512102,"Felpudos, alfombritas",0.001735,126,126
+articulo,A0513101,Reparación y limpieza de muebles,0.006641,67,66
+articulo,A0513102,Reparación y limpieza de accesorios para el hogar,0.001119,21,21
+articulo,A0513103,Reparación de alfombras,9.7e-05,1,1
+articulo,A0521101,Almohadas y almohadones,0.015593,599,599
+articulo,A0521102,"Colchas, acolchados, cubrecamas",0.03184,784,784
+articulo,A0521103,"Frazadas, mantas",0.009596,415,415
+articulo,A0521104,"Sabanas, fundas",0.046996,1906,1903
+articulo,A0521201,Cortinas,0.016164,433,430
+articulo,A0521202,Manteles incluidos individuales,0.003396,388,388
+articulo,A0521203,Repasadores/servilletas,0.002271,560,560
+articulo,A0521204,"Telas para confeccionar sábanas, manteles, toallas, servilletas, etc.",0.001907,98,98
+articulo,A0521205,"Toallas, toallones",0.012475,920,917
+articulo,A0521206,Otros artículos de blanco y mantelería,0.002147,63,63
+articulo,A0521207,"Otros productos textiles para el hogar  (cubre muebles, toldos, banderas, etc.)",0.001894,28,28
+articulo,A0521301,Reparación de productos textiles para el hogar,0.000103,9,9
+articulo,A0531101,"Cocina, anafe a gas",0.094208,349,349
+articulo,A0531102,"Cocina, anafe eléctrico",0.01084,44,44
+articulo,A0531103,Horno a gas,0.004859,20,20
+articulo,A0531104,Horno eléctrico,0.019079,204,204
+articulo,A0531105,Microondas,0.016064,142,142
+articulo,A0531106,Freezer,0.023548,81,81
+articulo,A0531107,Heladera sin freezer,0.012188,41,41
+articulo,A0531108,Heladera con freezer,0.187292,418,418
+articulo,A0531109,Otros artefactos grandes para cocinar y conservar alimentos,0.010817,49,49
+articulo,A0531201,Aire acondicionado,0.145276,348,347
+articulo,A0531202,"Aspiradora, enceradora",0.00376,69,69
+articulo,A0531203,"Calefón, termotanque a gas",0.029858,123,123
+articulo,A0531204,"Calefón, termotanque a otros combustibles",0.012871,96,96
+articulo,A0531205,Estufa a kerosene/gasoil,0.000234,4,4
+articulo,A0531206,"Estufa, calefactor a gas",0.012469,87,87
+articulo,A0531207,"Estufa, calefactor eléctrico",0.013861,247,246
+articulo,A0531208,Extractor de aire,0.001645,26,26
+articulo,A0531209,Lavavajilla,0.007777,23,23
+articulo,A0531210,"Otros artefactos grandes para limpiar, climatizar y conservar la vivienda",0.006012,51,51
+articulo,A0531301,Lavarropa y lavasecarropa,0.170054,569,569
+articulo,A0531302,Secarropa,0.015782,134,134
+articulo,A0531303,Máquina de coser o tejer,0.003664,29,29
+articulo,A0531304,Otros artefactos para limpiar y conservar la ropa,0.00033,13,13
+articulo,A0532101,"Abrelatas, cuchillo, pelapapas eléctrico",0.000843,100,100
+articulo,A0532102,"Cafetera, pava, tetera eléctrica",0.012894,368,368
+articulo,A0532103,"Licuadora, batidora, procesadora, juguera, molinillo p/café, exprimidor, tostadora, freidora, panquequera y helador",0.027323,551,549
+articulo,A0532104,Plancha eléctrica para la ropa,0.005808,198,198
+articulo,A0532105,"Ventilador de mesa o de pie, turbo circulador",0.020274,381,380
+articulo,A0532106,"Ventilador de techo, de pared",0.003474,78,78
+articulo,A0532107,Otros artefactos eléctricos pequeños para el hogar,0.004601,125,125
+articulo,A0532108,Mantas y almohadillas eléctricas,0.001164,12,12
+articulo,A0533101,Reparación de artefactos  grandes  para cocinar y conservar alimentos,0.008494,121,121
+articulo,A0533102,"Reparación de artefactos para limpiar, climatizar y conservar la vivienda",0.01009,146,146
+articulo,A0533103,Reparación de artefactos para limpiar y conservar la ropa,0.011201,167,167
+articulo,A0533104,Reparación de artefactos eléctricos pequeños para el hogar,0.001535,67,67
+articulo,A0541101,Asadera y fuente para horno,0.009447,164,164
+articulo,A0541102,"Budinera, tartera, pizzera",0.005013,114,114
+articulo,A0541103,"Cacerola, olla, jarro, hervidor, colador",0.089227,296,296
+articulo,A0541104,"Plancha para bifes, parrilla (no eléctricos)",0.011701,53,53
+articulo,A0541105,"Sartén, panquequera (no eléctricos)",0.022152,136,136
+articulo,A0541106,"Pava, cafetera, tetera (no eléctricos)",0.008598,127,127
+articulo,A0541107,"Mate, bombilla",0.009353,279,279
+articulo,A0541108,"Fuentes de mesa, bols, cazuelas, tarros para cocina",0.003144,67,67
+articulo,A0541109,Cubiertos sueltos o en juego,0.019723,309,309
+articulo,A0541110,"Espumadera, cucharón, colador, batidor, pisapapa",0.003526,101,101
+articulo,A0541111,"Exprimidor, rallador, abrelatas, destapador, molinillo manual (no eléctricos)",0.004997,91,91
+articulo,A0541112,"Azucarera, mantequera, salero, dulcera, yerbera, aceitera, vinagrera, especiero",0.00166,51,51
+articulo,A0541113,"Otros utensilios de metal (termo, sifón recargable, cortantes, moldes de muffins, etc.)",0.019368,191,190
+articulo,A0541201,"Fuentes, bols, asadera de loza, cristal, cerámica",0.017699,327,327
+articulo,A0541202,Copas y vasos sueltos o en juego,0.041077,934,934
+articulo,A0541203,Platos sueltos o en juego,0.042461,567,567
+articulo,A0541204,Tazas sueltas o en juego,0.015556,309,309
+articulo,A0541205,Otros artículos de loza y cristalería,0.007393,99,99
+articulo,A0541301,"Bandejas, platos, vasos, bols, fuentes",0.02126,606,605
+articulo,A0541302,"Dulcera, mantequera, salero, azucarera, yerbera, aceitera, vinagrera, especiero, tarros para el hogar",0.001908,79,79
+articulo,A0541303,"Espumadera, cucharón, colador de té, batidor",0.002452,123,123
+articulo,A0541304,"Mamadera, utensilios para bebé",0.006932,133,132
+articulo,A0541305,Recipientes para conservar alimentos,0.011838,348,348
+articulo,A0541306,Otros artículos de plástico,0.010599,228,228
+articulo,A0541307,Otros artículos de madera,0.00193,54,54
+articulo,A0541401,Heladera portátil,0.008877,44,44
+articulo,A0541402,"Chango, bolsas, canastos para compras, fundas para ropa",0.007691,345,343
+articulo,A0541403,Tabla de planchar,0.002351,25,25
+articulo,A0541404,"Otros artículos no eléctricos de materiales diversos: buzón, caja de seguridad, balanza de cocina, purificadores",0.016534,55,55
+articulo,A0551101,Bomba de agua,0.008347,101,101
+articulo,A0551102,"Cortadora de césped, tractores de jardín, bordeadora",0.0263,202,202
+articulo,A0551103,Generador de electricidad,0.004462,11,11
+articulo,A0551104,Soldadores eléctricos,0.016589,87,87
+articulo,A0551105,"Taladro, sierra, pulidora",0.022537,309,308
+articulo,A0551106,Otras herramientas eléctricas y mecánicas,0.033433,347,343
+articulo,A0551201,Reparación de herramientas eléctricas y mecánicas,0.004115,71,71
+articulo,A0551202,Alquiler de herramientas eléctricas y mecánicas,0.001879,17,17
+articulo,A0552101,Escalera,0.00662,107,107
+articulo,A0552102,Herramientas de mano,0.009677,497,494
+articulo,A0552103,Herramientas y accesorios para jardinería,0.002174,111,110
+articulo,A0552104,Artículos de ferretería,0.00725,476,472
+articulo,A0552201,Pilas y baterías para uso general,0.026838,1188,1187
+articulo,A0552202,Cables,0.018731,199,198
+articulo,A0552203,Enchufes e interruptores,0.012993,263,262
+articulo,A0552204,"Lámpara incandescente, lámpara bajo consumo, tubo fluorescente, halógenas, dicroicas, etc.",0.086382,1812,1807
+articulo,A0552205,"Linternas, faroles tipo sol de noche",0.005857,88,88
+articulo,A0552206,Timbres y alarmas,0.003333,19,19
+articulo,A0552207,"Transformadores, estabilizadores, disyuntores, jabalinas",0.001818,29,29
+articulo,A0552208,Otros materiales eléctricos y de iluminación,0.023596,147,147
+articulo,A0552301,Reparación de herramientas pequeñas,0.000674,32,32
+articulo,A0561101,Acondicionadores y suavizantes para ropa,0.064394,1030,1019
+articulo,A0561102,"Apresto, almidón",0.001496,24,24
+articulo,A0561103,"Cera, brillo para pisos",0.009203,134,133
+articulo,A0561104,Crema limpiadora,0.006214,101,101
+articulo,A0561105,"Desengrasante, desinfectante, líquidos limpiadores",0.112882,2385,2307
+articulo,A0561106,Desodorante y aromatizante de ambientes/baño,0.062315,1114,1094
+articulo,A0561107,Detergente líquido para ropa,0.223053,2025,1987
+articulo,A0561108,Detergente liquido para vajilla,0.121764,3590,3551
+articulo,A0561109,Insecticidas varios,0.052249,888,863
+articulo,A0561110,Jabón en pan,0.015254,867,851
+articulo,A0561111,Jabón en polvo para ropa,0.166683,2929,2871
+articulo,A0561112,Lavandina,0.122027,3901,3821
+articulo,A0561113,"Limpiametales, lustramuebles",0.012035,200,199
+articulo,A0561114,Limpiavidrios,0.002783,70,70
+articulo,A0561115,Polvo limpiador,0.004516,20,20
+articulo,A0561116,"Pomada, renovador para calzado",0.00154,32,32
+articulo,A0561117,Otros artículos de limpieza,0.012236,65,65
+articulo,A0561201,"Balde, palangana, cestos",0.027288,877,877
+articulo,A0561202,"Escoba, escobillón, plumero, lampazo, secador y cepillos varios",0.049246,2225,2223
+articulo,A0561203,"Esponja, lana de acero, estropajo",0.014934,812,799
+articulo,A0561204,Guantes de goma,0.007613,150,150
+articulo,A0561205,Paños de celulosa,0.002481,74,74
+articulo,A0561206,"Trapo de piso, rejilla, patines, gamuzas",0.014938,523,518
+articulo,A0561207,"Otros utensilios de limpieza: pala para recoger basura, tabla de lavar",0.010387,417,417
+articulo,A0561301,"Agujas de coser y tejer, alfileres, broches",0.002874,204,204
+articulo,A0561302,Otros accesorios para coser y tejer,0.004663,148,147
+articulo,A0561303,"Bandejas, platos, vasos y recipientes descartables",0.005165,152,152
+articulo,A0561304,"Bolsas para freezer, filtro para cafetera",0.002946,153,153
+articulo,A0561305,"Papel de aluminio, manteca, film para cocina",0.007224,276,276
+articulo,A0561306,Servilletas de papel y rollos de papel,0.111741,3051,2986
+articulo,A0561307,"Velas, velones, sahumerios",0.007191,471,471
+articulo,A0561308,Adhesivos varios,0.001165,84,84
+articulo,A0561309,Bolsas para residuos,0.025802,640,608
+articulo,A0561310,Fósforos,0.006098,268,266
+articulo,A0561311,"Otros artículos: escarbadientes,  broches, perchas, repuesto filtro de agua, etc.",0.00538,259,258
+articulo,A0562101,"Servicio doméstico con retiro por hora (sueldo, aguinaldo y viáticos)",1.046403,1393,1393
+articulo,A0562102,"Servicio doméstico sin retiro (cama adentro),(sueldo, aguinaldo y viáticos)",0.054294,25,25
+articulo,A0562103,Gastos en seguridad social por la contratación del personal doméstico,0.015186,91,91
+articulo,A0562104,"Servicio doméstico con retiro mensual (sueldo, aguinaldo y viáticos)",0.280766,218,218
+articulo,A0562105,"Tareas de asistencia y cuidado de personas  (sueldo, aguinaldo y viáticos)",0.254151,233,233
+articulo,A0562201,"Jardinero, chofer, mayordomo, etc. (sueldo, aguinaldo y viáticos)",0.094157,523,523
+articulo,A0562202,"Gastos en seguridad social por la contratación del personal doméstico  (jardinero, chofer, mayordomo, etc.)",0.002842,17,17
+articulo,A0562203,"Servicio de seguridad (vigilancia, seguridad privada, servicio de alarma, etc.)",0.079557,311,310
+articulo,A0562301,"Limpieza de ropa de cama, blanco y mantelería.",0.000973,76,76
+articulo,A0562302,Limpieza de cortinas y alfombras,6e-05,4,4
+articulo,A0562401,Alquiler de textiles para el hogar,0.000223,6,6
+articulo,A0562402,"Alquiler de vajilla (platos, vasos)",0.00098,12,12
+articulo,A0562403,Alquiler de mesas y sillas,0.000698,11,11
+articulo,A0562404,"Fumigación, desratización",0.008109,40,40
+articulo,A0611101,Alergia,0.165981,447,445
+articulo,A0611102,Antibióticos y antisépticos,0.177173,817,808
+articulo,A0611103,Anticonceptivos,0.058147,171,171
+articulo,A0611104,Antiinflamatorios,0.108217,730,726
+articulo,A0611105,Cardíacos,0.122596,387,382
+articulo,A0611106,Dermatológicos,0.100459,268,263
+articulo,A0611107,Diabetes,0.120413,240,238
+articulo,A0611108,Diarrea,0.019338,41,41
+articulo,A0611109,Digestivos,0.134019,873,863
+articulo,A0611110,Fiebre o dolor,0.282327,2754,2693
+articulo,A0611111,Homeopáticos y hierbas medicinales,0.008352,32,32
+articulo,A0611112,"psiquiátricos, nervios",0.210287,417,413
+articulo,A0611113,Oncológicos,0.021921,14,14
+articulo,A0611114,Presión,0.290312,1018,1008
+articulo,A0611115,Productos dietéticos,0.007948,19,19
+articulo,A0611116,Tiroides y hormonas,0.063902,334,333
+articulo,A0611117,Tos,0.032246,221,221
+articulo,A0611118,Vacunas y sueros,0.023392,36,36
+articulo,A0611119,Vitaminas o tónicos,0.083057,270,267
+articulo,A0611120,Otros medicamentos,0.365535,837,822
+articulo,A0612101,"Alcohol, agua oxigenada, antisépticos, desinfectantes",0.012803,281,278
+articulo,A0612102,Algodón,0.013453,308,305
+articulo,A0612103,Gasas y vendas,0.00634,80,79
+articulo,A0612104,"Jeringas, agujas",0.001306,30,29
+articulo,A0612105,Preservativos,0.003223,29,29
+articulo,A0612106,"Tela adhesiva, curitas",0.004057,112,112
+articulo,A0612107,Termómetro,0.000882,6,6
+articulo,A0612108,Otros elementos para primeros auxilios,0.014449,108,108
+articulo,A0613101,Limpieza de lentes de contactos,0.00319,15,15
+articulo,A0613102,Anteojos,0.140534,1503,1498
+articulo,A0613103,Lentes de contacto,0.019954,230,228
+articulo,A0613104,Anticonceptivos mecánicos,0.001366,51,51
+articulo,A0613105,"Aparatos y accesorios ortopédicos y terapéuticos (silla de ruedas, bastón, plantillas, etc.)",0.005879,121,118
+articulo,A0613106,"Equipo para nebulización, oxígeno, vaporización, tensiómetro, medidor de glucosa, etc.",0.004228,63,63
+articulo,A0613107,"Prótesis dentaria, coronas, perno, aparatos de ortodoncia",0.07112,256,255
+articulo,A0613108,"Otras prótesis (audífonos, marcapasos, etc.)",0.013336,40,40
+articulo,A0613109,"Reparaciones de anteojos, aparatos ortopédicos, nebulizadores",0.002672,72,72
+articulo,A0621101,Consulta clínica general,0.100837,1795,1795
+articulo,A0621102,Consulta cardiología,0.025062,451,451
+articulo,A0621103,Consulta gastroenterología,0.012194,145,145
+articulo,A0621104,"Consulta ginecología, obstetricia",0.024071,433,433
+articulo,A0621105,"Consulta nariz, garganta y oído",0.012421,127,127
+articulo,A0621106,Consulta oftalmología,0.035529,456,456
+articulo,A0621107,Consulta pediatría,0.03609,615,615
+articulo,A0621108,Consulta psiquiatría,0.024705,145,145
+articulo,A0621109,Otras consultas médicas,0.051566,531,531
+articulo,A0621110,Compra de chequeras y ordenes para consultas médicas,0.014452,1027,1027
+articulo,A0622101,Consulta odontológica general,0.093101,568,568
+articulo,A0622102,Consulta odontológica: extracción,0.034368,114,114
+articulo,A0622103,Consulta odontológica: obturación (arreglo de caries),0.02818,139,139
+articulo,A0622104,Tratamiento de conducto,0.050799,72,72
+articulo,A0622105,Implantes dentarios,0.142607,52,52
+articulo,A0622106,"Otras consultas odontológicas (limpieza, blanqueo, etc.)",0.08531,161,161
+articulo,A0622107,Compra de chequeras y ordenes para servicios odontológicos,0.010839,1027,1027
+articulo,A0623101,Alquiler de aparatos y accesorios ortopédicos y terapéuticos,0.001638,30,30
+articulo,A0623102,"Consulta traumatología, reumatología",0.029298,403,402
+articulo,A0623103,Psicología,0.140726,365,364
+articulo,A0623104,Psicopedagogía,0.020369,60,60
+articulo,A0623105,Fisioterapia y kinesiología,0.039214,215,215
+articulo,A0623106,Fonoaudiología,0.007522,56,56
+articulo,A0623107,Tratamientos oncológicos,0.012013,31,31
+articulo,A0623108,Enfermería,0.003318,44,44
+articulo,A0623109,"Análisis de laboratorio comunes (sangre, orina, materia fecal, etc.)",0.047262,697,697
+articulo,A0623110,"Análisis de laboratorio complejos (estudio hormonal, anticuerpos, radioinmunoensayos, etc.)",0.02221,194,194
+articulo,A0623111,"Estudios radiológicos comunes (radiografía simple sin contraste, electrocardiograma, encefalograma, etc.)",0.017825,252,252
+articulo,A0623112,"Estudios radiológicos complejos (ecografía, mamografía, tomografía, centellograma, densitometría ósea, resonancia magnética, ecodoppler, endoscopia, biopsia, etc.)",0.069249,405,405
+articulo,A0623113,"Aplicación de inyecciones, presión arterial",0.007852,67,67
+articulo,A0623114,Diálisis,0.000224,7,7
+articulo,A0623115,Traslado en ambulancia,0.000581,7,7
+articulo,A0623116,Otros servicios y/o tratamientos para la salud,0.082172,241,241
+articulo,A0623117,Compra de chequeras y ordenes para servicios auxiliares,0.010839,1027,1027
+articulo,A0623118,Otros gastos,0.026673,106,106
+articulo,A0631101,Cirugía con internación,0.055632,220,219
+articulo,A0631102,Cirugía sin internación,0.058072,109,109
+articulo,A0631103,Internación,0.003689,87,87
+articulo,A0631104,"Internación diurna (incluye análisis, radiografía y otros estudios)",0.000962,20,20
+articulo,A0631105,Parto,0.001529,16,16
+articulo,A0641101,Cuota de afiliación voluntaria a un sistema de salud (prepaga),1.781768,1665,1663
+articulo,A0641102,Cuota adicional a la obra social obligatoria,0.436699,787,780
+articulo,A0641103,Cuota de emergencia médica,0.071814,571,570
+articulo,A0711101,Compra de  automóvil,3.904484,1159,1153
+articulo,A0711102,Compra de camión u ómnibus,0.017793,3,3
+articulo,A0711103,Compra de camioneta o combi,0.717081,120,119
+articulo,A0711201,Venta de  automóvil,-1.681411,750,750
+articulo,A0711202,Venta de camión u ómnibus,-0.001598,3,3
+articulo,A0711203,Venta de camioneta o combi,-0.129892,54,54
+articulo,A0712101,"Compra de motocicleta, ciclomotor, cuatriciclo",0.224735,515,508
+articulo,A0712201,"Venta de motocicleta, ciclomotor, cuatriciclo",-0.073001,148,148
+articulo,A0713101,Compra de bicicleta para adulto,0.031077,220,218
+articulo,A0713201,Venta de bicicleta para adulto,-0.003568,45,45
+articulo,A0714101,"Compra de vehículos de tracción a sangre: sulky, carro, etc. y caballo para transporte, etc.",0.005208,2,2
+articulo,A0714102,Compra de otros vehículos,0.028946,8,8
+articulo,A0714201,"Venta de vehículos de tracción a sangre: sulky, carro, etc. y caballo para transporte, etc.",-0.001878,3,3
+articulo,A0714202,Venta de otros vehículos,-0.016188,6,6
+articulo,A0721101,Baterías,0.030968,426,426
+articulo,A0721102,Bujías,0.004914,154,154
+articulo,A0721103,"Cubiertas, neumáticos",0.092216,685,680
+articulo,A0721104,Equipos de gas y su instalación,0.012072,28,28
+articulo,A0721105,"Accesorios varios (matafuegos, balizas, portaequipaje, alarma, etc.)",0.004834,145,145
+articulo,A0721106,Repuestos y accesorios para el vehículo de uso del hogar,0.034002,406,403
+articulo,A0721107,"Productos de limpieza y conservación para el vehículo de uso del hogar: fundas, cubreautos, espumas, etc.",0.003323,136,135
+articulo,A0722101,,0.001845,2,2
+articulo,A0722102,Nafta súper,4.218806,10513,8446
+articulo,A0722103,Nafta premium,0.982595,1203,1070
+articulo,A0722201,"Diesel, gasoil",0.736815,850,799
+articulo,A0722202,Diesel premium,0.179225,226,207
+articulo,A0722301,"Gas natural comprimido, GNC",0.346702,889,808
+articulo,A0722401,Otros gastos en combustibles,0.01523,46,43
+articulo,A0723101,"Cambio y/o compra de aceite, lubricantes",0.438552,1545,1541
+articulo,A0723102,Balanceo de ruedas,0.022227,465,465
+articulo,A0723103,Chapa y pintura,0.050122,166,166
+articulo,A0723104,Inspección técnica,0.038479,961,958
+articulo,A0723105,"Lavado, engrase",0.123902,1645,1644
+articulo,A0723106,Reparaciones diversas y sus repuestos,0.291946,1680,1669
+articulo,A0724101,Alquiler de la cochera,0.187796,454,453
+articulo,A0724102,Guardería de embarcación,0.004099,7,7
+articulo,A0724103,Estacionamiento mensual,0.030052,199,199
+articulo,A0724104,Estacionamiento por hora y/o estadía,0.054547,454,409
+articulo,A0724105,Lecciones para conducir,0.003794,69,69
+articulo,A0724106,Obtención de licencia de conducir,0.010655,341,341
+articulo,A0724107,"Abono de peaje, telepeaje",0.055091,167,167
+articulo,A0724108,Peaje diario,0.101699,450,396
+articulo,A0724109,Alquiler de autos sin chofer,0.000771,4,4
+articulo,A0724110,Localización de vehículos,0.00523,14,14
+articulo,A0724111,"Otros gastos por viajes de turismo, negocios, etc. (alquiler de bicicletas, motos, etc.)",0.010004,53,53
+articulo,A0731101,Abono de tren corta distancia,0.001013,10,10
+articulo,A0731102,Boleto de tren de media y larga distancia,0.004637,35,35
+articulo,A0731103,Boleto tren corta distancia,0.084453,1260,923
+articulo,A0731104,Subterráneo,0.085081,1357,1017
+articulo,A0732101,Abono de colectivo urbano o suburbano,0.039239,485,485
+articulo,A0732102,"Abono mensual de chárter (combi, ómnibus)",0.014921,33,33
+articulo,A0732103,"Pasaje diario en chárter (combi, ómnibus)",0.037986,123,108
+articulo,A0732104,Boleto de colectivo urbano o suburbano,1.492504,16658,9806
+articulo,A0732105,Ómnibus de media y larga distancia dentro del país,0.11723,1573,1549
+articulo,A0732106,"Remis, alquiler de auto con chofer",0.392422,1844,1613
+articulo,A0732107,Taxi,0.272182,1531,1306
+articulo,A0732108,Transporte escolar mensual,0.072655,166,166
+articulo,A0732109,"Otros abonos (remis, taxi)",0.019332,97,97
+articulo,A0732110,Pasaje de larga distancia en charter o combi,0.00628,86,86
+articulo,A0732111,Ómnibus de media y larga distancia internacional,0.014565,156,152
+articulo,A0733101,Pasajes de avión de cabotaje,0.087581,370,367
+articulo,A0733102,Pasajes de avión internacional,0.396658,356,347
+articulo,A0734101,Abono de lancha,0.004056,12,12
+articulo,A0734102,"Pasaje de buque, lancha y aliscafo dentro del país",0.0018,13,13
+articulo,A0734103,"Pasaje de buque, lancha y aliscafo internacional",0.005421,34,30
+articulo,A0735101,Otros transportes públicos,0.003038,52,40
+articulo,A0735102,Compra de tarjeta recargable de transporte público,0.002271,32,32
+articulo,A0736101,"Servicio de mudanza, flete, guardamuebles",0.029413,421,420
+articulo,A0811101,Servicios  de mensajería,0.00155,124,124
+articulo,A0811102,"Estampilla postal, envío de cartas, postales",0.000672,4,4
+articulo,A0811104,Otros servicios postales,0.003601,16,15
+articulo,A0821101,Equipos fijos de teléfono y de fax,0.062716,370,369
+articulo,A0821102,Equipos móviles de teléfono celular,0.482825,2227,2193
+articulo,A0821103,Accesorios de equipos telefónicos fijos,0.008767,335,335
+articulo,A0821104,Accesorios para equipos de telefonía móvil,0.00433,376,373
+articulo,A0821105,Reparaciones de equipos telefónicos y de fax,0.008096,222,222
+articulo,A0831101,Servicio de teléfono fijo en el hogar,0.68712,8410,8384
+articulo,A0831102,Tarjetas para teléfono fijo en el hogar,0.005427,93,93
+articulo,A0831103,"Instalaciones de telefonía fija, habilitaciones, etc.",0.002976,13,13
+articulo,A0831104,Servicio de teléfono de la vivienda secundaria,0.004228,37,37
+articulo,A0831201,Abono a celular con factura fija,1.921269,12339,12214
+articulo,A0831202,Abono a celular con factura libre,0.148292,1829,1828
+articulo,A0831203,Tarjetas o recarga virtual para teléfonos móviles,0.401045,5815,4246
+articulo,A0831301,Conexión a Internet desde teléfono fijo,0.067914,406,406
+articulo,A0831302,Conexión a Internet por cable,0.12426,1151,1150
+articulo,A0831303,Conexión a Internet satelital,0.143157,1371,1370
+articulo,A0831304,Conexión a Internet móvil,0.023758,197,197
+articulo,A0831305,Recarga de paquete de datos (Internet móvil),0.000317,4,4
+articulo,A0831306,"Conexión a Internet desde locutorio, cabinas, etc.",0.00057,20,19
+articulo,A0831307,Internet Banda Ancha,1.034383,7875,7874
+articulo,A0831308,"Tarjetas telefónicas para larga distancia, llamadas desde locutorios, teléfonos públicos, envío y recepción de",0.000319,8,8
+articulo,A0911101,"Radio, equipo de música, GPS  para el vehículo de uso del hogar",0.004497,29,29
+articulo,A0911102,Televisor,0.417609,1189,1185
+articulo,A0911103,"Reproductor de DVD, Blue Ray (incluye portátil)",0.002084,33,33
+articulo,A0911104,"Otros equipos para TV, DVD: home cinema, home teather, etc.)",0.003168,25,25
+articulo,A0911105,"Accesorios para TV, DVD: conectividad, control remoto, etc.",0.001418,68,68
+articulo,A0911106,"Blu ray , DVD, CD rom etc.",0.000882,25,25
+articulo,A0911107,Consola de sonido,0.002768,7,7
+articulo,A0911201,"Radio, radiograbador, radiodespertador",0.004613,89,89
+articulo,A0911202,"Equipo musical, minicomponente, microcomponente, etc.",0.039004,228,228
+articulo,A0911203,"Reproductor multimedia: Ipod, grabador",0.003319,34,34
+articulo,A0911204,"Accesorios para audio: auriculares, conectividad, etc.",0.008038,189,188
+articulo,A0912101,Cámaras y accesorios (teleobjetivo),0.007519,24,24
+articulo,A0912102,Cámara digital,0.011558,33,33
+articulo,A0912103,"Videocámara, filmadora, proyectores de películas",0.002455,12,12
+articulo,A0912104,"Instrumentos ópticos: microscopio, telescopio, binoculares",0.000106,4,4
+articulo,A0912105,"Otros equipos fotográficos de filmación, proyección  e instrumentos ópticos",0.002335,11,11
+articulo,A0913101,"Computadora de escritorio, CPU",0.038721,99,99
+articulo,A0913102,"Computadora personal: notebook, netbook",0.123669,299,299
+articulo,A0913103,"Impresora, escáner, multifunción",0.015665,138,138
+articulo,A0913104,"Mouse, teclado, cables, filtro, placas de red, webcam, parlantes, auriculares, etc.",0.006094,260,260
+articulo,A0913105,Software,0.000443,9,9
+articulo,A0913106,"Disco rígido, grabadora, lectora, memoria, placa de sonido, router, modem, etc.",0.005088,83,83
+articulo,A0913107,"Lector digital de libros, tabletas",0.015306,129,128
+articulo,A0913108,Monitor,0.003008,28,28
+articulo,A0913109,"Otros equipos de computación, calculadora y accesorios varios",0.003701,93,92
+articulo,A0913110,disco externo,0.002459,11,11
+articulo,A0914101,"Casetes vírgenes para video, audio, películas para filmar",8.2e-05,1,1
+articulo,A0914102,Pendrive y tarjetas de memoria,0.020901,371,371
+articulo,A0914103,"Cartucho, tonner, cinta para impresora",0.024934,153,153
+articulo,A0914104,Rollo fotográfico (excluye revelado),0.000482,3,3
+articulo,A0914105,Otros medios para grabación,0.00033,4,4
+articulo,A0914201,"Casetes y discos grabados, vinilos",0.001027,12,12
+articulo,A0914202,CD grabados,0.001958,57,57
+articulo,A0914203,DVD grabados,0.004047,85,85
+articulo,A0914204,Películas grabadas,0.003511,155,155
+articulo,A0915101,"Reparación de equipos de TV, video casetera, etc.",0.006535,91,91
+articulo,A0915102,"Reparación de equipos de radio, minicomponentes, etc.",0.000648,23,23
+articulo,A0915103,"Reparación de equipos fotográficos, videocámaras, de filmación y proyección  e instrumentos ópticos",0.000387,7,7
+articulo,A0915104,"Reparación de equipos de computación, calculadora, etc.",0.007574,158,158
+articulo,A0921101,"Botes, lanchas, motores fuera de borda, velas, etc.",0.009957,7,7
+articulo,A0921102,"Caballos y ponis, vehículos de tracción a sangre",0.00186,3,3
+articulo,A0921103,"Canoas, kayac, tablas de surf a vela",0.001271,10,10
+articulo,A0921104,Casas rodantes y remolques,0.008173,1,1
+articulo,A0921201,"Máquinas de pin ball, máquinas para juegos, etc.",1.1e-05,1,1
+articulo,A0921202,"Mesas de billar, mesas de ping pong",0.000994,4,4
+articulo,A0921203,Otros equipos duraderos para la recreación,0.002424,8,7
+articulo,A0922101,"Batería, tumbadora, bombo",0.005326,18,18
+articulo,A0922102,"Guitarra, bajo",0.007412,54,54
+articulo,A0922103,"Piano, órgano",0.001593,11,11
+articulo,A0922104,"Trompeta, clarinete, flauta, flauta dulce, armónica",0.000883,31,31
+articulo,A0922105,Otros instrumentos musicales,0.005951,51,51
+articulo,A0923101,Reparación de equipos duraderos para la recreación,0.001479,11,11
+articulo,A0923102,Reparación de instrumentos musicales,0.001448,24,24
+articulo,A0931101,"Juegos de salón: dados, ludo, cartas, etc.",0.0174,226,226
+articulo,A0931102,Consola de videojuegos,0.153961,78,78
+articulo,A0931103,"Video juegos y accesorios: CD, DVD, cartuchos para juegos electrónicos, etc.",0.048447,216,216
+articulo,A0931104,"Juguetes a cuerda, a fricción, eléctricos o a pilas",0.056784,300,300
+articulo,A0931105,Juguetes para armar,0.039576,318,318
+articulo,A0931106,Juguetes para bebé: sonajero,0.030052,267,267
+articulo,A0931107,Muñecos/as,0.068591,529,529
+articulo,A0931108,"Bicicleta (excepto para adulto) triciclo, zapatilla, monopatín, otros rodados",0.133506,195,195
+articulo,A0931109,"Entretenimientos varios: artículos de colección (estampillas, etc.), figuritas y álbumes, materiales de artesaní",0.015905,169,167
+articulo,A0931110,"Máscaras, disfraces, etc.",0.008157,76,76
+articulo,A0931111,"Adornos de navidad (guirnaldas, luces, etc.)",0.007987,586,584
+articulo,A0931112,Otros juegos y juguetes,0.085347,621,620
+articulo,A0931113,Reparación de juegos y juguetes,0.005192,28,28
+articulo,A0932101,"Calzado deporte varios: botines para fútbol, zapatos de golf, botas de esquí, calzados de patinaje, ruedas, clavos,",0.234622,520,520
+articulo,A0932102,"Pelota para deporte varios: fútbol, rugby",0.017623,187,187
+articulo,A0932103,"Paleta, raqueta, palos de golf, : palos de hockey",0.01762,40,40
+articulo,A0932104,"Tobillera, rodillera, muñequera, canillera, guantes, anteojeras, antiparras, etc",0.015128,107,107
+articulo,A0932105,"Aparatos para gimnasia: pesas, discos, colchonetas, etc.",0.038324,38,38
+articulo,A0932106,"Armas de fuego y municiones para caza, deporte y protección personal",0.0051,3,3
+articulo,A0932107,"Artículos de caza, pesca, náutica, esquí, buceo, paracaídas: caña, equipo de neoprene, patas de rana, cantimplora, p",0.01231,43,43
+articulo,A0932108,"Carpas, bolsas de dormir, colchones inflables, mochila para campamento y andinismo",0.010513,35,35
+articulo,A0932109,"Otros artículos deportivos, de campamento y recreación, etc.",0.005624,35,35
+articulo,A0932110,"Reparación de artículos para el deporte, campamento y recreación",0.002225,15,15
+articulo,A0932111,"Equipos de protección para deportes: chalecos salvavidas, acolchados para el cuerpo, cinturones, soportes, etc.",0.005797,28,28
+articulo,A0932112,"Equipos para juegos de playas y al aire libre, voleibol, discos, botes, balsas y piscinas inflables, arco de fútbol,",0.015497,30,30
+articulo,A0933101,Flores y plantas naturales,0.05992,909,906
+articulo,A0933102,Tierra y fertilizantes,0.012185,325,325
+articulo,A0933103,Flores y plantas artificiales,0.003338,64,64
+articulo,A0933104,"Otros artículos para jardinería: macetas, portamacetas, etc",0.017821,233,232
+articulo,A0934101,Compra de mascota,0.021561,101,101
+articulo,A0934102,Alimento para mascota,0.783172,8045,8005
+articulo,A0934103,Artículos relativos a mascotas,0.045831,721,718
+articulo,A0935101,"Servicios veterinarios (consultas, vacunas, internación, etc.)",0.149695,914,913
+articulo,A0935102,"Otros servicios para mascotas (paseador de perros, peluquería, educación, alojamiento, etc.)",0.040758,343,340
+articulo,A0941101,"Alquiler de equipos y accesorios para deportes: aeroplanos, botes, caballos, de equipo de esquí y campamento, etc.",0.021115,12,12
+articulo,A0941102,"Alquiler de cancha de fútbol, tenis, paddle",0.022395,248,248
+articulo,A0941103,Colonia de vacaciones,0.019558,30,30
+articulo,A0941104,"Cuota de club deportivo y sus actividades (pileta, tenis, etc.)",0.260777,1359,1353
+articulo,A0941105,Cuota de gimnasio,0.215546,1303,1303
+articulo,A0941106,"Entrada a espectáculos deportivos: fútbol, tenis, hipódromo, etc.",0.037624,289,250
+articulo,A0941107,Fichas y tarjetas para juegos,0.008493,77,75
+articulo,A0941108,"Lecciones en grupo o individual: esquí, natación, equitación, baile (tango), etc.  Escuela de fútbol",0.126303,752,751
+articulo,A0941109,"Otros servicios deportivos: guías, guardarropa, inscripción para competencia, pista de esquí, aerosilla, etc.",0.002605,17,16
+articulo,A0941110,"Alquiler de calzado para deportes: botas de esquí, botines de futbol, zapatos de golf, patines, etc.",0.000496,3,3
+articulo,A0941111,"Enseñanza artística (danzas, guitarra, pintura, canto, etc.)",0.136251,903,899
+articulo,A0942101,Televisión por cable o satelital,2.007001,15477,15468
+articulo,A0942102,"Alquiler de películas de video, DVD, video juegos",0.000477,10,10
+articulo,A0942103,Revelado y copia de películas fotográficas,0.002141,24,24
+articulo,A0942104,"Fotografías (foto carnet, foto escolar)",0.003,44,44
+articulo,A0942105,"Alquiler de equipos de televisión, video, etc.",0.002759,2,2
+articulo,A0942106,"Café concert, baile",0.087042,328,290
+articulo,A0942107,Cine,0.17131,662,579
+articulo,A0942108,"Parque de diversiones, circo, zoológico, centro recreativo, exposiciones",0.024256,83,72
+articulo,A0942109,"Teatro, concierto",0.101389,319,274
+articulo,A0942110,Otros servicios recreativos y culturales,0.005715,51,51
+articulo,A0942111,"Servicios de transmisión continua de videos, música, películas por Internet (streaming)",0.055447,966,964
+articulo,A0942112,"Fiesta (salón, orquesta, animación, cotillón, fotografía, filmación, comida, bebida, arreglos florales, etc.)",0.10619,362,362
+articulo,A0943101,"Prode, lotería, quiniela, rifa, casino, carreras de caballos",0.021802,454,432
+articulo,A0951101,"Diccionarios, enciclopedias, atlas",0.017446,139,139
+articulo,A0951102,Libros infantiles,0.057488,479,478
+articulo,A0951103,"Novelas, ensayos, cuentos y poesías",0.098086,739,736
+articulo,A0951104,Libro digital (Ebook),0.003413,34,34
+articulo,A0951105,Otros libros (excluidos los textos educativos),0.047225,358,357
+articulo,A0951201,Textos primarios,0.100028,473,473
+articulo,A0951202,Textos secundarios,0.058763,321,321
+articulo,A0951203,Textos universitarios y de formación profesional,0.085895,426,422
+articulo,A0951204,"Otros textos educativos (trabajos prácticos, apuntes, etc.)",0.049391,532,532
+articulo,A0952101,Diarios y periódicos,0.023842,427,405
+articulo,A0952102,Revistas no profesionales,0.012139,111,108
+articulo,A0952103,Revistas profesionales,0.000378,10,10
+articulo,A0952104,Suscripción a diarios y periódicos,0.063359,517,514
+articulo,A0952105,Suscripción a revistas no profesionales,0.005045,79,79
+articulo,A0952106,Suscripción a revistas profesionales,0.004351,43,43
+articulo,A0953101,Tarjetas y calendarios,0.002343,28,28
+articulo,A0953102,"Mapas y planos carreteros, globos terráqueos, mapas de pared, guías turísticas y de calles",0.001249,61,61
+articulo,A0953103,Otros materiales impresos diversos: posters,0.008878,90,90
+articulo,A0954101,Cuota de materiales,0.030179,454,453
+articulo,A0954102,Adhesivos escolares para actividades educativas,0.006789,217,209
+articulo,A0954103,"Anotador, block, repuesto  para carpeta, resma para impresora",0.039566,394,363
+articulo,A0954104,"Bolígrafo, lapicera, roller, lápiz mecánico, porta mina",0.012227,391,367
+articulo,A0954105,Carpetas,0.011697,125,116
+articulo,A0954106,Cartucheras y canoplas,0.004613,40,39
+articulo,A0954107,Compás,0.000328,10,9
+articulo,A0954108,Cuaderno,0.029006,330,313
+articulo,A0954109,Fotocopias,0.080478,1549,1327
+articulo,A0954110,Goma de borrar,0.001022,103,101
+articulo,A0954111,"Lápiz de color, pastel, cera, temperas",0.010622,144,141
+articulo,A0954112,Lápiz negro,0.001586,112,105
+articulo,A0954113,"Marcadores, resaltadores",0.009011,190,188
+articulo,A0954114,"Material de dibujo, pintura y cerámica",0.00872,78,77
+articulo,A0954115,Material para dibujo técnico,0.002977,25,25
+articulo,A0954116,"Papel para forrar, glacé, cartulina, etiquetas, sobres, mapas escolares",0.016545,502,478
+articulo,A0954117,"Regla, escuadra, transportador",0.001104,42,42
+articulo,A0954118,Otros materiales escolares,0.04683,413,391
+articulo,A0954119,Impresiones,0.003244,60,60
+articulo,A0961101,Paquete turístico para viajar al exterior,0.855183,345,339
+articulo,A0961102,Paquete turístico para viajar dentro del país,0.302466,507,507
+articulo,A0961103,Excursiones desde el lugar de vacaciones,0.024268,148,145
+articulo,A0961104,Excursiones desde el lugar en que reside habitualmente,0.005481,51,51
+articulo,A1011101,Aranceles de jardín de infantes 3 a 4 años,0.241166,385,385
+articulo,A1011102,Matrícula de jardín de infantes 3 a 4 años,0.061954,273,273
+articulo,A1011103,Aranceles de preescolar,0.109009,235,235
+articulo,A1011104,Matrícula de preescolar,0.021527,165,165
+articulo,A1011105,Aranceles de enseñanza primaria,0.833094,1089,1088
+articulo,A1011106,Matrícula de enseñanza primaria,0.207258,943,941
+articulo,A1021101,Aranceles de enseñanza secundaria,0.559901,962,961
+articulo,A1021102,Matrícula de enseñanza secundaria,0.134183,783,781
+articulo,A1031101,Aranceles de enseñanza superior o universitaria,0.390359,633,630
+articulo,A1031102,Matrícula de enseñanza superior o universitaria,0.094297,394,390
+articulo,A1041101,Aranceles y matrícula  de enseñanza especial,0.008595,25,25
+articulo,A1041102,Clases o cursos de apoyo,0.085684,442,442
+articulo,A1041103,Cursos de computación,0.014628,89,89
+articulo,A1041104,"Enseñanza técnica y comercial (curso de impuestos, secretariado, electricista, electromecánico, etc.)",0.043926,130,130
+articulo,A1041105,Idioma extranjero,0.188714,683,681
+articulo,A1041106,"Otros cursos de educación no formal (cocina, repostería, corte y confección, peluquería, artesanías, etc.)",0.094792,483,483
+articulo,A1111101,"Almuerzo en restaurantes, bar",0.270024,642,563
+articulo,A1111102,"Cena en restaurantes, bar",0.294406,526,461
+articulo,A1111103,"Desayuno en restaurantes, bar",0.064986,479,428
+articulo,A1111104,"Merienda en restaurantes, bar",0.055054,289,264
+articulo,A1111105,"Menú completo (Ejecutivo) en restaurantes, bar",0.245494,375,336
+articulo,A1111106,"Comidas rápidas en restaurantes, bar",0.168467,504,443
+articulo,A1111107,"Sandwiches (lomitos, hamburguesas, panchos, etc.) y bebidas en restaurantes, bar",0.282058,1972,1651
+articulo,A1111108,"Pizza y bebidas en restaurantes, bar",0.228666,1268,1173
+articulo,A1111109,"Postres en restaurantes, bar en restaurantes, bar",0.041232,486,425
+articulo,A1111110,"Café, té, mate cocido solo en restaurantes, bar",0.10162,938,800
+articulo,A1111111,"Café, té, mate cocido con facturas o tostadas en restaurantes, bar",0.091846,647,575
+articulo,A1111112,"Agua mineral, soda en restaurantes, bar",0.016789,290,256
+articulo,A1111113,"Gaseosas en restaurantes, bar",0.080213,1637,1396
+articulo,A1111114,"Cerveza en restaurantes, bar",0.153705,1220,1109
+articulo,A1111115,"Vino en restaurantes, bar",0.026057,142,132
+articulo,A1111116,"Bebidas alcohólicas en restaurantes, bar",0.045663,161,152
+articulo,A1111117,"Otras bebidas en restaurantes, bar",0.025783,385,361
+articulo,A1111118,"Otras comidas con o sin bebidas listas para consumir en restaurantes, bar",0.118403,375,344
+articulo,A1111119,"Carne vacuna asada/spiedo en restaurantes, bar",0.144316,390,352
+articulo,A1111120,"Pollo asado/spiedo en restaurantes, bar",0.03233,204,197
+articulo,A1111121,"Empanadas y tartas en restaurantes, bar",0.056442,575,528
+articulo,A1111122,"Ensaladas varias en restaurantes, bar",0.030341,194,174
+articulo,A1111123,"Milanesa de carne, suprema en restaurantes, bar",0.085734,517,479
+articulo,A1111124,"Sandwiches de miga (simple, triple) en restaurantes, bar",0.027108,292,275
+articulo,A1111125,"Comidas en base a carnes en restaurantes, bar",0.088467,376,343
+articulo,A1111126,"Comidas en base a pastas en restaurantes, bar",0.063678,336,310
+articulo,A1111127,"Comidas en base a pescado en restaurantes, bar",0.026895,113,106
+articulo,A1111128,"Comidas en base a tubérculos en restaurantes, bar",0.023406,308,293
+articulo,A1111129,"Comidas en base a verduras y legumbres en restaurantes, bar",0.006336,63,54
+articulo,A1111130,"Combo (snaks + gaseosa) en restaurantes, bar",0.045631,173,157
+articulo,A1111201,Carne vacuna asada/spiedo,0.115576,497,461
+articulo,A1111202,Pollo asado/spiedo,0.198089,1358,1294
+articulo,A1111203,Empanadas y tartas,0.450428,3566,3160
+articulo,A1111204,Ensaladas varias,0.072969,612,568
+articulo,A1111205,"Milanesa de carne, suprema",0.158017,1045,975
+articulo,A1111206,Pizza- fainá- fugazza,0.324418,2000,1818
+articulo,A1111207,Postres,0.025853,392,364
+articulo,A1111208,"Sandwiches de miga (simple, triple)",0.108183,1559,1336
+articulo,A1111209,"Otro tipo de sandwiches (lomitos, hamburguesas, milanesas, panchos, jamón y queso, etc.)",0.412922,4490,3475
+articulo,A1111210,Comidas en base a carnes,0.112397,709,661
+articulo,A1111211,Comidas en base a pastas,0.100418,694,649
+articulo,A1111212,Comidas en base a pescado,0.044011,182,172
+articulo,A1111213,Comidas en base tubérculos,0.058563,765,708
+articulo,A1111214,Comidas en base a verduras y legumbres,0.023498,282,268
+articulo,A1111215,Desayuno o merienda para llevar,0.046592,394,331
+articulo,A1111216,Menú y/o combo para llevar,0.275965,904,782
+articulo,A1111217,Otras comidas listas para consumir,0.2863,1444,1294
+articulo,A1112101,"Almuerzo o cena en comedores escolares, universitarios o fabriles",0.264142,802,715
+articulo,A1112102,"Desayuno y merienda en comedores escolares, universitarios o fabriles",0.032191,225,193
+articulo,A1112103,"Café, té, mate cocido en comedores escolares, universitarios o fabriles",0.014325,121,112
+articulo,A1112104,"Gaseosas, jugos, agua mineral en comedores escolares, universitarios o fabriles",0.022236,333,296
+articulo,A1112105,"Bebidas alcohólicas en comedores escolares, universitarios o fabriles",0.001008,24,23
+articulo,A1112106,"Sandwiches (lomitos, hamburguesas, panchos, etc.) en comedores escolares, universitarios o fabriles",0.031889,332,303
+articulo,A1112107,"Pizza , empanadas, tartas, etc. en comedores escolares, universitarios o fabriles",0.022117,226,205
+articulo,A1112108,"Postres varios en comedores escolares, universitarios o fabriles",0.00776,74,70
+articulo,A1112109,Cuota de comedor escolar,0.032441,116,116
+articulo,A1121101,Hotel o pensión con o sin comida,0.342138,700,682
+articulo,A1121102,"Otros alojamientos (camping, etc.)",0.014493,98,98
+articulo,A1121103,Otros gastos relacionados con alojamiento y estadía,0.021115,81,81
+articulo,A1211101,"Manicuría, pedicuría y depilación",0.11366,1035,1031
+articulo,A1211102,Peluquería para hombre,0.212596,5147,5146
+articulo,A1211103,Peluquería para mujer,0.440572,4625,4623
+articulo,A1211104,Peluquería para niño,0.043917,1034,1034
+articulo,A1211105,Tatuajes y piercing,0.02496,117,117
+articulo,A1211106,"Otros servicios para el cuidado personal (masajes, spa, sauna, cosmetología, etc.)",0.021188,158,158
+articulo,A1212101,"Máquinas de afeitar, cortadora de pelo, depiladoras eléctricas",0.054782,751,750
+articulo,A1212102,"Secadores, planchita, enrulador de cabello",0.030266,111,111
+articulo,A1212103,"Otros aparatos eléctricos para el cuidado personal: masajeador, etc.",0.016068,27,27
+articulo,A1212104,Reparación de aparatos eléctricos para el cuidado personal,0.000665,7,7
+articulo,A1213101,"Cepillos dentales, hilo dental, palillos interdentales",0.024101,362,358
+articulo,A1213102,"Hoja de afeitar, repuesto para máquina de afeitar, máquina de afeitar",0.028556,473,471
+articulo,A1213103,Pañales descartables para adultos,0.027513,91,84
+articulo,A1213104,Pañales descartables para bebés,0.252519,1082,998
+articulo,A1213105,Papel higiénico,0.283278,6100,5910
+articulo,A1213106,Pañuelos de papel,0.011372,346,336
+articulo,A1213107,"Toallas faciales, toallas humedecidas",0.017864,255,252
+articulo,A1213108,"Toallas higiénicas, tampones, protectores diarios",0.081485,1406,1355
+articulo,A1213109,Otros artículos descartables para el cuidado personal,0.007781,158,156
+articulo,A1213201,"Colonia, loción, perfume",0.047363,187,180
+articulo,A1213202,"Cosméticos: base, rubor, etc.",0.005645,21,21
+articulo,A1213203,"Crema de afeitar, espuma",0.005718,79,79
+articulo,A1213204,"Crema de belleza, de manos, de limpieza, nutritiva, demaquilladora, para el cuerpo, bronceadores, etc.",0.065216,419,413
+articulo,A1213205,"Champú, crema de enjuague, acondicionador",0.369196,3528,3448
+articulo,A1213206,"Delineador, rímel, sombra",0.002851,19,19
+articulo,A1213207,Dentífrico,0.110261,2387,2355
+articulo,A1213208,Desodorante,0.117708,1543,1509
+articulo,A1213209,Esmalte y quitaesmalte,0.008419,162,156
+articulo,A1213210,"Fijador para el pelo, mousse, gel",0.005694,74,74
+articulo,A1213211,Jabón de tocador,0.135402,3584,3509
+articulo,A1213212,Lápiz labial,0.004159,35,35
+articulo,A1213213,Talco,0.013067,322,320
+articulo,A1213214,"Tintura, matizador, oxidante",0.034492,249,248
+articulo,A1213215,Otros artículos de tocador,0.02073,204,203
+articulo,A1213301,"Alicate, tijera, pinza",0.004029,103,103
+articulo,A1213302,"Peine, cepillo para el pelo, brocha de afeitar",0.003605,145,145
+articulo,A1213303,"Otros artículos no eléctricos para el cuidado personal: masajeador, bolsa de agua caliente, etc.",0.003036,81,80
+articulo,A1231101,Alhaja,0.022749,143,143
+articulo,A1231102,Fantasía,0.025006,396,395
+articulo,A1231103,Reloj pulsera,0.018962,126,126
+articulo,A1231104,"Reloj despertador, reloj de viaje",0.001467,41,41
+articulo,A1231105,"Reparación de alhajas, relojes",0.002885,31,31
+articulo,A1232101,"Billetera, portadocumentos",0.016751,265,265
+articulo,A1232102,"Cartera, bolso, mochila de vestir",0.117856,542,541
+articulo,A1232103,Otros artículos de marroquinería,0.008151,42,42
+articulo,A1232104,Reparaciones de artículos de marroquinería,0.002093,23,23
+articulo,A1232105,Paraguas,0.008222,164,164
+articulo,A1232106,Reparación de paraguas,0.000117,1,1
+articulo,A1232107,Encendedor - carga,0.001747,111,109
+articulo,A1232108,"Pipa, boquilla, accesorios",0.003469,44,42
+articulo,A1232109,"Bolso, bolsón de viaje, mochila",0.005525,198,198
+articulo,A1232110,Mochila escolar o deportiva,0.027744,739,737
+articulo,A1232111,Mochila para transportar bebés y cambiador,0.001364,39,39
+articulo,A1232112,Portafolios,0.000353,14,14
+articulo,A1232113,Valija para viaje,0.008089,113,113
+articulo,A1232114,Otros bienes diversos,0.001191,11,11
+articulo,A1232115,Mantenimiento y reparación de estos bienes,0.000416,23,23
+articulo,A1241101,Geriátrico con alojamiento y comida,0.094913,30,30
+articulo,A1241102,Geriátrico de día,2.4e-05,1,1
+articulo,A1241103,Residencias de ancianos con alojamiento y comida,0.049314,10,10
+articulo,A1241105,Servicios de rehabilitaciones varias,0.002088,10,10
+articulo,A1241106,Otros servicios sociales,0.000802,12,12
+articulo,A1241201,Aranceles de jardín maternal 0 a 2 años,0.15223,149,149
+articulo,A1241202,Matrícula de jardín maternal 0 a 2 años,0.02946,77,77
+articulo,A1251101,Seguro de vida,0.06849,738,736
+articulo,A1252101,"Seguros relacionados con la vivienda: incendio, destrucción, etc.",0.019328,654,653
+articulo,A1252102,"Otros seguros: del hogar (sustracción de artículos del hogar), cajero automático, garantía extendida, protecció",0.017201,1238,1234
+articulo,A1254101,Seguro de vehículos,0.646159,7566,7528
+articulo,A1255101,Seguro de asistencia al viajero,0.007331,75,75
+articulo,A1255102,Seguros de retiro,0.016522,50,50
+articulo,A1262101,Alquiler de caja de seguridad,0.00752,82,82
+articulo,A1262102,Costo de mantenimiento de caja de ahorro,0.010195,477,477
+articulo,A1262103,"Cargo por tarjeta de crédito (costo de renovación, emisión, resumen, etc.)",0.026616,1058,1056
+articulo,A1262104,Giros y transferencias,0.004142,38,38
+articulo,A1271101,Abonos para servicios profesionales (excluidos servicio de la salud),0.004542,40,40
+articulo,A1271102,"Albergue transitorio, hotel por horas",0.001483,20,20
+articulo,A1271103,"Cuotas de afiliación a asociaciones profesionales y  otras que brindan servicios varios,  -A.C.A.-",0.015753,154,151
+articulo,A1271104,Gastos por comisiones de inmobiliarias y gestores,0.063422,125,125
+articulo,A1271105,"Gastos por obtención de documentos: DNI, pasaporte, etc.",0.009116,325,325
+articulo,A1271106,"Compra o alquiler de nicho, panteón, parcela en cementerio público o privado",0.008105,116,115
+articulo,A1271107,Servicio de sepelio,0.020078,378,378
+articulo,A1271108,"Otros gastos funerarios: derechos, impuestos, flores, ceremonia religiosas, etc.",0.008045,82,82
+articulo,A1271109,"Servicios profesionales: abogado, contador, escribano, arquitecto, etc., excluidos los de la salud",0.198741,471,469
+articulo,A1271110,"Reproducciones de documentos (sellos, impuestos, legalizaciones, etc.)",0.007248,97,96
+articulo,A1271111,"Pago por noticias y anuncios en la prensa, avisos clasificados",0.0006,22,22
+articulo,A1271112,Otros servicios personales no incluidos anteriormente,0.004474,42,41
